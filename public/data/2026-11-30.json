@@ -1,0 +1,60 @@
+{
+  "date": "2026-11-30",
+  "levels": {
+    "1": {
+      "title": "No Time to Die",
+      "description": "2021 James Bond film by Cary Joji Fukunaga",
+      "extract": " No Time to Die is a 2021 spy thriller film and the twenty-fifth film in the James Bond series produced by Eon Productions. The sequel to Spectre (2015), it is the fifth and final film to star Daniel Craig as the fictional British MI6 agent James Bond. In the film, Bond has retired from active service in MI6 and is recruited by the CIA to extract a kidnapped scientist carrying deadly DNA-targeting nanobots, leading him to uncover a plot by the bioterrorist Lyutsifer Safin to kill millions of people. The film was directed by Cary Joji Fukunaga from a screenplay he co-wrote with Neal Purvis and Robert Wade and Phoebe Waller-Bridge, based on a story conceived by Purvis, Wade, and Fukunaga. In addition to Craig, Léa Seydoux, Ben Whishaw, Naomie Harris, Jeffrey Wright, Christoph Waltz, Ralph Fiennes, and Rory Kinnear reprise their roles from previous films, with Rami Malek, Lashana Lynch, Billy Magnussen, Ana de Armas, David Dencik, and Dali Benssalah appearing in new roles.",
+      "url": "https://en.wikipedia.org/wiki/No_Time_to_Die",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/en/thumb/f/fe/No_Time_to_Die_poster.jpg/330px-No_Time_to_Die_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "score": 0.78,
+      "allTimeViews": 33536622,
+      "incomingLinks": 927,
+      "languages": 58
+    },
+    "2": {
+      "title": "Hakka cuisine",
+      "description": "Ethnic cuisine of the Hakka people",
+      "extract": "Hakka cuisine is the cooking style of the Hakka people. It is found primarily in the Chinese provinces of Guangdong, Fujian, and Jiangxi, as well as parts of Taiwan and within countries with significant overseas Hakka communities. There are many restaurants in mainland China, Taiwan, Hong Kong, Indonesia, Malaysia, Singapore, and Thailand, as well as in the United States and Canada, that serve Hakka food. Hakka cuisine was listed in 2014 on the first Hong Kong Inventory of Intangible Cultural Heritage.",
+      "url": "https://en.wikipedia.org/wiki/Hakka_cuisine",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Suan_Pan_Zi.jpg/330px-Suan_Pan_Zi.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "score": 0.566,
+      "allTimeViews": 595371,
+      "incomingLinks": 254,
+      "languages": 11
+    },
+    "3": {
+      "title": "Dishwasher detergent",
+      "description": "Type of detergent used in a dishwasher",
+      "extract": "Dishwasher detergent is a detergent made for washing dishes in a dishwasher. Dishwasher detergent is different from dishwashing liquid made to wash dishes by hand.",
+      "url": "https://en.wikipedia.org/wiki/Dishwasher_detergent",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Detergent_tablet.jpg/330px-Detergent_tablet.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "score": 0.409,
+      "allTimeViews": 231176,
+      "incomingLinks": 40,
+      "languages": 3
+    },
+    "4": {
+      "title": "Charles A. Foote",
+      "description": "American politician",
+      "extract": "Charles Augustus Foote was a United States representative from New York.",
+      "url": "https://en.wikipedia.org/wiki/Charles_A._Foote",
+      "thumbnail": null,
+      "score": 0.364,
+      "allTimeViews": 4226,
+      "incomingLinks": 26,
+      "languages": 5
+    },
+    "5": {
+      "title": "1972 Bristol Open – Doubles",
+      "description": "1972 tennis event results",
+      "extract": "Bob Hewitt and Frew McMillan won the title, defeating Clark Graebner and Lew Hoad 6–3, 6–2 in the final.",
+      "url": "https://en.wikipedia.org/wiki/1972_Bristol_Open_%E2%80%93_Doubles",
+      "thumbnail": null,
+      "score": 0.249,
+      "allTimeViews": 1236,
+      "incomingLinks": 6,
+      "languages": 2
+    }
+  }
+}
