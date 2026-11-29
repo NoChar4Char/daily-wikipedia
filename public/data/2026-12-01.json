@@ -1,0 +1,60 @@
+{
+  "date": "2026-12-01",
+  "levels": {
+    "1": {
+      "title": "World War II",
+      "description": "Global conflict from 1939 to 1945",
+      "extract": "World War II, or the Second World War, was a global conflict between two coalitions: the Allies and the Axis powers. Nearly all of the world's countries were involved, with many engaging in total war on an unprecedented scale. World War II was the deadliest conflict in history, causing the deaths of 60 to 75 million people, a majority of whom were civilians. Millions died as a result of massacres, starvation, disease and genocides. After the Allied victory, Germany, Austria, Japan and Korea were occupied, and German and Japanese leaders were tried for war crimes.",
+      "url": "https://en.wikipedia.org/wiki/World_War_II",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Bundesarchiv_Bild_101I-646-5188-17%2C_Flugzeuge_Junkers_Ju_87.jpg/330px-Bundesarchiv_Bild_101I-646-5188-17%2C_Flugzeuge_Junkers_Ju_87.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "score": 0.998,
+      "allTimeViews": 110548571,
+      "incomingLinks": 217991,
+      "languages": 242
+    },
+    "2": {
+      "title": "Down Argentine Way",
+      "description": "1940 film by Irving Cummings",
+      "extract": "Down Argentine Way is a 1940 American musical comedy-drama film made in Technicolor by Twentieth Century Fox. It stars Don Ameche, Betty Grable, and Carmen Miranda, with Charlotte Greenwood, J. Carrol Naish, Henry Stephenson, Katharine Aldridge, Leonid Kinskey, and Chris-Pin Martin. The film made a star of Grable in her first leading role for the studio, although she had already appeared in 31 films, and it introduced American audiences to Miranda.",
+      "url": "https://en.wikipedia.org/wiki/Down_Argentine_Way",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Down_Argentine_Way_%281940_Poster%29.jpg/330px-Down_Argentine_Way_%281940_Poster%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "score": 0.587,
+      "allTimeViews": 178718,
+      "incomingLinks": 305,
+      "languages": 18
+    },
+    "3": {
+      "title": "Salikhovo, Chishminsky District, Republic of Bashkortostan",
+      "description": "Selo in Bashkortostan, Russia",
+      "extract": "Salikhovo is a rural locality in Alkinsky Selsoviet, Chishminsky District, Bashkortostan, Russia. The population was 252 as of 2010. There are 4 streets.",
+      "url": "https://en.wikipedia.org/wiki/Salikhovo%2C_Chishminsky_District%2C_Republic_of_Bashkortostan",
+      "thumbnail": null,
+      "score": 0.447,
+      "allTimeViews": 913,
+      "incomingLinks": 93,
+      "languages": 13
+    },
+    "4": {
+      "title": "Attachment (painting)",
+      "description": "Painting by Edwin Landseer",
+      "extract": "Attachment is an 1829 oil painting by the English artist Edwin Landseer. It illustrates a scene inspired by the Scottish writer Walter Scott's 1805 poem Helvellyn. It portrays a young man who fell and died while climbing the mountain of that name in the Lake District. His faithful terrier continued to stand guard while his body still lay undiscovered. It was part of a developing theme in romantic art demonstrating a dog's love for a man in the face of death, including Landseer's 1830 diploma piece for the Royal Academy The Faithful Hound.",
+      "url": "https://en.wikipedia.org/wiki/Attachment_(painting)",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Edwin_Landseer_-_Attachment.jpg/330px-Edwin_Landseer_-_Attachment.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "score": 0.346,
+      "allTimeViews": 3542,
+      "incomingLinks": 61,
+      "languages": 2
+    },
+    "5": {
+      "title": "Adai, Khyber Pakhtunkhwa",
+      "description": "Place in Federally Administered Tribal Areas, Pakistan",
+      "extract": "Adai is a town in the Federally Administered Tribal Areas of Pakistan. It is located at 34°57'54N 71°33'53E with an altitude of 1376 metres.",
+      "url": "https://en.wikipedia.org/wiki/Adai%2C_Khyber_Pakhtunkhwa",
+      "thumbnail": null,
+      "score": 0.245,
+      "allTimeViews": 931,
+      "incomingLinks": 6,
+      "languages": 2
+    }
+  }
+}
