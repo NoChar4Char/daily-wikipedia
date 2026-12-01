@@ -1,0 +1,60 @@
+{
+  "date": "2026-12-02",
+  "levels": {
+    "1": {
+      "title": "Asia Argento",
+      "description": "Italian actress and filmmaker (born 1975)",
+      "extract": "Asia Argento is an Italian actress and filmmaker. The daughter of filmmaker Dario Argento, she has had roles in several of her father's features and achieved mainstream success with appearances in XXX (2002), Land of the Dead (2005), and Marie Antoinette (2006). Her other notable acting credits include Queen Margot (1994), Let's Not Keep in Touch (1994), Traveling Companion (1996), Last Days (2005), and Islands (2011). Argento is the recipient of several accolades, including two David di Donatello awards for Best Actress and three Italian Golden Globes. Her directorial credits include The Heart Is Deceitful Above All Things (2004) and Misunderstood (2014).",
+      "url": "https://en.wikipedia.org/wiki/Asia_Argento",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Asia_argento_at_the_Locarno_FilmFestival_2026-1_%28cropped%29.jpg/330px-Asia_argento_at_the_Locarno_FilmFestival_2026-1_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "score": 0.729,
+      "allTimeViews": 15967365,
+      "incomingLinks": 433,
+      "languages": 49
+    },
+    "2": {
+      "title": "Lady Midday",
+      "description": "Slavic mythological creature",
+      "extract": "Poludnitsa is a mythical character common to the various Slavic countries of Eastern Europe. She is referred to as Południca in Polish, Полудниця in Ukrainian, Полудница (Poludnitsa) in Serbian, Bulgarian and Russian, Polednice in Czech, Pśezpołdnica in Lower Sorbian, Poludnica in Slovak, Připołdnica in Upper Sorbian, and Полознича (Poloznicha) in Komi, Chirtel Ma in Yiddish. The plural form of this word is poludnitsy. Poludnitsa is a noon demon in Slavic mythology. She can be referred to in English as \"Lady Midday\", \"Noonwraith\" or \"noon witch\". She was usually pictured as a young woman dressed in white that roamed field bounds. She assailed folk working at noon, causing heatstrokes and aches in the neck; sometimes she even caused madness.",
+      "url": "https://en.wikipedia.org/wiki/Lady_Midday",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Milet%C3%ADn-socha-Polednice2011.jpg/330px-Milet%C3%ADn-socha-Polednice2011.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "score": 0.588,
+      "allTimeViews": 353435,
+      "incomingLinks": 185,
+      "languages": 21
+    },
+    "3": {
+      "title": "1999 Campionati Internazionali di Sicilia",
+      "description": "Tennis tournament",
+      "extract": "The 1999 Campionati Internazionali di Sicilia was a men's tennis tournaments played on outdoor clay courts in Palermo, Italy that was part of the World Series of the 1999 ATP Tour. It was the 21st edition of the tournament and was held from 4 October until 10 October 1999. Unseeded Arnaud di Pasquale won the singles title.",
+      "url": "https://en.wikipedia.org/wiki/1999_Campionati_Internazionali_di_Sicilia",
+      "thumbnail": null,
+      "score": 0.418,
+      "allTimeViews": 692,
+      "incomingLinks": 221,
+      "languages": 5
+    },
+    "4": {
+      "title": "2024 Cary Tennis Classic – Men's doubles",
+      "description": "2024 tennis event results",
+      "extract": "Andrew Harris and Rinky Hijikata were the defending champions but chose not to defend their title.",
+      "url": "https://en.wikipedia.org/wiki/2024_Cary_Tennis_Classic_%E2%80%93_Men's_doubles",
+      "thumbnail": null,
+      "score": 0.284,
+      "allTimeViews": 915,
+      "incomingLinks": 11,
+      "languages": 3
+    },
+    "5": {
+      "title": "Maa Bharati Ke Sapoot",
+      "description": "Indian charitable website",
+      "extract": "Maa Bharati Ke Sapoot is a website run by India's Ministry of Defence to benefit members of Indian Armed Forces. Defence Minister Rajnath Singh launched it in 2022, so that the public can contribute directly to the Armed Forces Battle Casualties Welfare Fund (AFBCWF).",
+      "url": "https://en.wikipedia.org/wiki/Maa_Bharati_Ke_Sapoot",
+      "thumbnail": null,
+      "score": 0.201,
+      "allTimeViews": 2903,
+      "incomingLinks": 2,
+      "languages": 1
+    }
+  }
+}
