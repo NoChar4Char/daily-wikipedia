@@ -1,0 +1,60 @@
+{
+  "date": "2026-12-03",
+  "levels": {
+    "1": {
+      "title": "Vin Diesel",
+      "description": "American actor (born 1967)",
+      "extract": "Mark Sinclair Vincent, known professionally as Vin Diesel, is an American actor and filmmaker. One of the world's highest-grossing actors, he gained prominence for portraying Dominic \"Dom\" Toretto in the Fast & Furious franchise.",
+      "url": "https://en.wikipedia.org/wiki/Vin_Diesel",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Vin_Diesel_by_Gage_Skidmore_2.jpg/330px-Vin_Diesel_by_Gage_Skidmore_2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "score": 0.822,
+      "allTimeViews": 43830735,
+      "incomingLinks": 985,
+      "languages": 100
+    },
+    "2": {
+      "title": "Sirāt (film)",
+      "description": "2025 film by Oliver Laxe",
+      "extract": "Sirāt is a 2025 drama road film directed by Óliver Laxe and co-written by Santiago Fillol and Laxe. It follows a father in search of his missing daughter along with his son and a group of ravers in the deserts of southern Morocco.",
+      "url": "https://en.wikipedia.org/wiki/Sir%C4%81t_(film)",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/en/9/91/Sirat_2025.jpeg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "score": 0.584,
+      "allTimeViews": 21696,
+      "incomingLinks": 351,
+      "languages": 25
+    },
+    "3": {
+      "title": "Mandibular second molar",
+      "description": "Human tooth",
+      "extract": "The mandibular second molar is the tooth located distally from both the mandibular first molars of the mouth but mesial from both mandibular third molars. This is true only in permanent teeth. The function of this molar is similar to that of all molars in regard to grinding being the principal action during mastication, commonly known as chewing. Though there is more variation between individuals than that of the first mandibular molar, there are usually four cusps on mandibular second molars: two on the buccal and two lingual. There are great differences between the deciduous (baby) mandibular molars and those of the permanent mandibular molars, even though their function is similar. The permanent mandibular molars are not considered to have any teeth that precede them. Despite being named molars, the deciduous molars are followed by permanent premolars.",
+      "url": "https://en.wikipedia.org/wiki/Mandibular_second_molar",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/2/24/Mandibular_second_molars01-01-06.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "score": 0.467,
+      "allTimeViews": 110719,
+      "incomingLinks": 57,
+      "languages": 8
+    },
+    "4": {
+      "title": "David Weber (clarinetist)",
+      "description": "Lithuanian-American classical clarinetist (1913–2006)",
+      "extract": "David Weber was an American classical clarinetist known for the beauty of his tone, his inspired playing, and his influential teaching of the clarinet.",
+      "url": "https://en.wikipedia.org/wiki/David_Weber_(clarinetist)",
+      "thumbnail": null,
+      "score": 0.34,
+      "allTimeViews": 11757,
+      "incomingLinks": 19,
+      "languages": 3
+    },
+    "5": {
+      "title": "John David Mongin House",
+      "description": "Historic house in Savannah, Georgia",
+      "extract": "The John David Mongin House is a historic home in Savannah, Georgia, United States. It is located at 24 Habersham Street in the southeastern civic lot of Warren Square. Built around 1797, six years after the square was established, it is one of the few surviving 18th-century buildings in Savannah.",
+      "url": "https://en.wikipedia.org/wiki/John_David_Mongin_House",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/John_David_Mongin_House.jpg/330px-John_David_Mongin_House.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "score": 0.217,
+      "allTimeViews": 1362,
+      "incomingLinks": 5,
+      "languages": 1
+    }
+  }
+}
