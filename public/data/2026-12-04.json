@@ -1,0 +1,60 @@
+{
+  "date": "2026-12-04",
+  "levels": {
+    "1": {
+      "title": "M. Karunanidhi",
+      "description": "Indian writer and politician (1924–2018)",
+      "extract": "Muthuvel Karunanidhi, popularly known as Kalaignar was an Indian politician, writer and screenwriter who served as Chief Minister of Tamil Nadu for five terms between 1969 and 2011 and was the longest-serving chief minister in the state's history. He was the ten-time president of the Dravida Munnetra Kazhagam (DMK) for nearly five decades and a leading figure in the Dravidian movement. He was noted for his contributions to Tamil literature, which include plays, novels, poems, and a multi-volume memoir.",
+      "url": "https://en.wikipedia.org/wiki/M._Karunanidhi",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/M._Karunanidhi_.jpg/330px-M._Karunanidhi_.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "score": 0.724,
+      "allTimeViews": 8684127,
+      "incomingLinks": 1520,
+      "languages": 25
+    },
+    "2": {
+      "title": "Ayesha Omar",
+      "description": "Pakistani actor, singer and model",
+      "extract": "Ayesha Omar is a Pakistani actress and occasional singer. Considered a style icon in her home country, Omar is one of the most popular and highest-paid actresses in Pakistan.",
+      "url": "https://en.wikipedia.org/wiki/Ayesha_Omar",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Ayesha_Omar_at_Uth_Records_Press_Conference.jpg/330px-Ayesha_Omar_at_Uth_Records_Press_Conference.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "score": 0.589,
+      "allTimeViews": 570004,
+      "incomingLinks": 228,
+      "languages": 17
+    },
+    "3": {
+      "title": "Giraffe seahorse",
+      "description": "Species of fish",
+      "extract": "The giraffe seahorse is a species of fish of the family Syngnathidae. It is found in coastal waters off of the south and east coasts of Africa, from South Africa to Tanzania, and possibly north to Kenya. It lives in estuarine seagrass beds, algae beds, and shallow reefs to depths of 45 metres (148 ft), where it can grow to lengths of 10 centimetres (3.9 in). It is expected to feed on small crustaceans, similar to other seahorses. This species is ovoviviparous, with males carrying eggs in a brood pouch before giving birth to live young. Individuals are sexually mature at around 6.5 centimetres (2.6 in). Major threats to the species include habitat loss, coastal development and pollution, and overexploitation through bycatch. Some other threats include human use by drying out the seahorse for traditional medicine or as a curio.",
+      "url": "https://en.wikipedia.org/wiki/Giraffe_seahorse",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Hippocampus_camelopardalis.jpg/330px-Hippocampus_camelopardalis.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "score": 0.419,
+      "allTimeViews": 8633,
+      "incomingLinks": 14,
+      "languages": 15
+    },
+    "4": {
+      "title": "Globe Discount City",
+      "description": null,
+      "extract": "Globe Discount City and Globe Shopping City was a chain of discount department stores that operated beginning in 1960. Globe stores were located in the Southwest United States and were operated as a \"big-box store\" retail arm of Walgreens for much of the chain's operational lifecycle. Massive financial losses led to the dispersal of the entire chain through a combination of liquidation sales and transferral of individual store locations in 1978. An independently-run Globe Discount City Store continued until its closure in 1999.",
+      "url": "https://en.wikipedia.org/wiki/Globe_Discount_City",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Globe-shopping-city.png/330px-Globe-shopping-city.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "score": 0.256,
+      "allTimeViews": 9336,
+      "incomingLinks": 3,
+      "languages": 2
+    },
+    "5": {
+      "title": "Marupō",
+      "description": null,
+      "extract": "\nMarupō was a Māori leader of the Ngāpuhi iwi (tribe) in northern New Zealand.",
+      "url": "https://en.wikipedia.org/wiki/Marup%C5%8D",
+      "thumbnail": null,
+      "score": 0.199,
+      "allTimeViews": 2465,
+      "incomingLinks": 2,
+      "languages": 1
+    }
+  }
+}
