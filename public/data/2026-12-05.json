@@ -1,0 +1,60 @@
+{
+  "date": "2026-12-05",
+  "levels": {
+    "1": {
+      "title": "Roger Moore",
+      "description": "English actor (1927–2017)",
+      "extract": "Sir Roger George Moore was an English actor. He was the third actor to portray Ian Fleming's fictional secret agent James Bond in the Eon Productions/Metro-Goldwyn-Mayer film series, playing the character in seven feature films: Live and Let Die (1973), The Man with the Golden Gun (1974), The Spy Who Loved Me (1977), Moonraker (1979), For Your Eyes Only (1981), Octopussy (1983) and A View to a Kill (1985). Moore's seven appearances as Bond are the most of any actor in the Eon-produced entries.",
+      "url": "https://en.wikipedia.org/wiki/Roger_Moore",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Sir_Roger_Moore_3_b.jpg/330px-Sir_Roger_Moore_3_b.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "score": 0.816,
+      "allTimeViews": 20500490,
+      "incomingLinks": 1393,
+      "languages": 88
+    },
+    "2": {
+      "title": "La Rixouse",
+      "description": "Commune in Bourgogne-Franche-Comté, France",
+      "extract": "La Rixouse is a commune in the Jura department in the region of Bourgogne-Franche-Comté in eastern France.",
+      "url": "https://en.wikipedia.org/wiki/La_Rixouse",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Pont_de_Roche_blanche01_2014-09-13.jpg/330px-Pont_de_Roche_blanche01_2014-09-13.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "score": 0.584,
+      "allTimeViews": 1802,
+      "incomingLinks": 521,
+      "languages": 34
+    },
+    "3": {
+      "title": "Analomink, Pennsylvania",
+      "description": "Unincorporated community in Pennsylvania, US",
+      "extract": "Analomink is a section of Stroud Township, Pennsylvania. It was founded in 1848 and originally known as Spragueville, due to the village's sprag manufacturing industry. Around 1906, the villagers changed its name to Analomink, a name long associated with the region.",
+      "url": "https://en.wikipedia.org/wiki/Analomink%2C_Pennsylvania",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Analomink%2C_PA_%281%29%2C_Feb._2024.jpg/330px-Analomink%2C_PA_%281%29%2C_Feb._2024.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "score": 0.411,
+      "allTimeViews": 19183,
+      "incomingLinks": 110,
+      "languages": 3
+    },
+    "4": {
+      "title": "2021 Nashville SC season",
+      "description": "Nashville SC 2021 soccer season",
+      "extract": "The 2021 Nashville SC season was the club's second season as a member of Major League Soccer. This was the club's last season in the Eastern Conference after being added to the Conference in 2020 after the MLS is Back Tournament as the club returns to the Western Conference the following season in 2022 due to the addition of Charlotte FC.",
+      "url": "https://en.wikipedia.org/wiki/2021_Nashville_SC_season",
+      "thumbnail": null,
+      "score": 0.369,
+      "allTimeViews": 17067,
+      "incomingLinks": 130,
+      "languages": 1
+    },
+    "5": {
+      "title": "Lusine (name)",
+      "description": "Name list",
+      "extract": "Lusine is an Armenian origin feminine given name. People with the name include:Lusine Aghabekyan, Armenian musician\nLusine Badalyan, Armenian television presenter and politician\nLusine Gevorkyan, Armenian musician\nLusine Hovhannisyan, Armenian football player\nLusine Tovmasyan, Armenian beauty pageant contestant and model\nLusine Zakaryan (1937–1992), Armenian musician",
+      "url": "https://en.wikipedia.org/wiki/Lusine_(name)",
+      "thumbnail": null,
+      "score": 0.193,
+      "allTimeViews": 4761,
+      "incomingLinks": 1,
+      "languages": 1
+    }
+  }
+}
