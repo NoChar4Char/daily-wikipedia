@@ -1,0 +1,60 @@
+{
+  "date": "2026-12-07",
+  "levels": {
+    "1": {
+      "title": "Jacksonville, Florida",
+      "description": "City in Florida, United States",
+      "extract": "Jacksonville, colloquially nicknamed Jax, is the most populous city proper in the U.S. state of Florida, located on the Atlantic coast of northeastern Florida. It is the county seat of Duval County, with which the city consolidated in 1968. It is the eleventh-most populous U.S. city, the fifth most populous city in the South, and the largest city in the Southeast, with a population of 949,611 at the 2020 U.S. census. The Jacksonville metropolitan area, at over 1.76 million residents, is the fourth-largest metropolitan area in Florida and 38th-largest in the United States. City-county consolidation greatly increased Jacksonville's official population and extended its boundaries, placing most of Duval County's population within the new municipal limits; Jacksonville grew to 900 square miles. It is the largest city by total area, land and water, in the contiguous United States.",
+      "url": "https://en.wikipedia.org/wiki/Jacksonville%2C_Florida",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Jacksonville_skyline.jpg/330px-Jacksonville_skyline.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "score": 0.907,
+      "allTimeViews": 9595456,
+      "incomingLinks": 11051,
+      "languages": 125
+    },
+    "2": {
+      "title": "Battle of Bautzen (1945)",
+      "description": "Battle in the Eastern Front of World War II",
+      "extract": "The Battle of Bautzen was one of the last battles of the Eastern Front during World War II in Europe. It was fought on the extreme southern flank of the Spremberg-Torgau Offensive, seeing days of pitched street fighting between forces of the Polish Second Army under elements of the Soviet 52nd Army and 5th Guards Army[a] on one side and elements of German Army Group Center in the form of the remnants of the 4th Panzer and 17th armies on the other.",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Bautzen_(1945)",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/GedenksteinBautzen.jpg/330px-GedenksteinBautzen.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "score": 0.552,
+      "allTimeViews": 580123,
+      "incomingLinks": 134,
+      "languages": 13
+    },
+    "3": {
+      "title": "Karol (name)",
+      "description": "Name list",
+      "extract": "Karol is a Basque, Polish, Slovak, and Slovene given name that is a form of Karl or Karolus. Notable people with the name include the following:",
+      "url": "https://en.wikipedia.org/wiki/Karol_(name)",
+      "thumbnail": null,
+      "score": 0.405,
+      "allTimeViews": 31306,
+      "incomingLinks": 17,
+      "languages": 8
+    },
+    "4": {
+      "title": "Katinger Watt",
+      "description": null,
+      "extract": "The Katinger Watt is an area near Kating in the south of the Eiderstedt peninsula in the north German state of Schleswig-Holstein which is partly maintained by the German Nature and Biodiversity Conservation Union, NABU. The Katinger Watt is part of two larger protected areas, of the Ramsar site Schleswig-Holstein Wadden Sea and adjacent areas and of a similarly named SPA.",
+      "url": "https://en.wikipedia.org/wiki/Katinger_Watt",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Katinger_watt_watt.JPG/330px-Katinger_watt_watt.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "score": 0.273,
+      "allTimeViews": 2047,
+      "incomingLinks": 10,
+      "languages": 2
+    },
+    "5": {
+      "title": "2020 Central Sparks season",
+      "description": null,
+      "extract": "The 2020 season was Central Sparks' first season, in which they competed in the 50 over Rachael Heyhoe Flint Trophy following reforms to the structure of women's domestic cricket in England. The side finished second in the North Group of the competition, winning three of their six matches but failing to qualify for the final.",
+      "url": "https://en.wikipedia.org/wiki/2020_Central_Sparks_season",
+      "thumbnail": null,
+      "score": 0.225,
+      "allTimeViews": 395,
+      "incomingLinks": 11,
+      "languages": 1
+    }
+  }
+}
