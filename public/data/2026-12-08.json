@@ -1,0 +1,60 @@
+{
+  "date": "2026-12-08",
+  "levels": {
+    "1": {
+      "title": "WhatsApp",
+      "description": "Messaging and VoIP service owned by Meta",
+      "extract": "WhatsApp Messenger, commonly known simply as WhatsApp, is an American social media, instant messaging (IM), and Voice over IP (VoIP) service accessible via desktop and mobile app. Owned by Meta Platforms, the service allows users to send text messages, voice messages, and video messages, make voice and video calls, and share images, documents, user locations, and other content. The service requires a cellular mobile telephone number to register. WhatsApp was launched in May 2009. In January 2018, WhatsApp released a standalone business app called WhatsApp Business which can communicate with the standard WhatsApp client. As of May 2025, the service had 3 billion monthly active users, making it the most popular messenger app. The name of the app is meant to sound like \"what's up\".",
+      "url": "https://en.wikipedia.org/wiki/WhatsApp",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/WhatsApp_Logo_green.svg/330px-WhatsApp_Logo_green.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "score": 0.87,
+      "allTimeViews": 73739218,
+      "incomingLinks": 2100,
+      "languages": 129
+    },
+    "2": {
+      "title": "United Nations Special Commission",
+      "description": "UN-led inspections of Iraq",
+      "extract": "United Nations Special Commission (UNSCOM) was an inspection regime created by the United Nations to ensure Iraq's compliance with policies concerning Iraqi production and use of weapons of mass destruction after the Gulf War. Between 1991 and 1997 its director was Rolf Ekéus; from 1997 to 1999 its director was Richard Butler.",
+      "url": "https://en.wikipedia.org/wiki/United_Nations_Special_Commission",
+      "thumbnail": null,
+      "score": 0.568,
+      "allTimeViews": 129217,
+      "incomingLinks": 362,
+      "languages": 13
+    },
+    "3": {
+      "title": "Sashiu Station",
+      "description": "Railway station in Usuki, Ōita Prefecture, Japan",
+      "extract": "Sashiu Station  is a passenger railway station located in the city of Usuki, Ōita, Japan. It is operated by JR Kyushu.",
+      "url": "https://en.wikipedia.org/wiki/Sashiu_Station",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Sashiu_Station.JPG/330px-Sashiu_Station.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "score": 0.408,
+      "allTimeViews": 1821,
+      "incomingLinks": 116,
+      "languages": 5
+    },
+    "4": {
+      "title": "Canton of Eurville-Bienville",
+      "description": "Canton of France",
+      "extract": "The canton of Eurville-Bienville is an administrative division of the Haute-Marne department, northeastern France. It was created at the French canton reorganisation which came into effect in March 2015. Its seat is in Eurville-Bienville.",
+      "url": "https://en.wikipedia.org/wiki/Canton_of_Eurville-Bienville",
+      "thumbnail": null,
+      "score": 0.388,
+      "allTimeViews": 1163,
+      "incomingLinks": 32,
+      "languages": 9
+    },
+    "5": {
+      "title": "Manfred Wagner (footballer, born 1968)",
+      "description": "German footballer",
+      "extract": "Manfred Wagner is a German former footballer who played in the late 1980s and the 1990s. He played mainly as a forward, but also as a midfielder.",
+      "url": "https://en.wikipedia.org/wiki/Manfred_Wagner_(footballer%2C_born_1968)",
+      "thumbnail": null,
+      "score": 0.241,
+      "allTimeViews": 643,
+      "incomingLinks": 14,
+      "languages": 1
+    }
+  }
+}
