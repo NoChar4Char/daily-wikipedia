@@ -1,0 +1,60 @@
+{
+  "date": "2026-12-10",
+  "levels": {
+    "1": {
+      "title": "LeBron James",
+      "description": "American basketball player (born 1984)",
+      "extract": "LeBron Raymone James is an American professional basketball player who plays as a forward for the Philadelphia 76ers of the National Basketball Association (NBA). Nicknamed \"King James\", he is the NBA's all-time leading scorer and has won four NBA championships from 10 NBA Finals appearances, including eight consecutive appearances between 2011 and 2018. He has won three Olympic gold medals as a member of the U.S. national team. James is widely regarded as one of the greatest basketball players of all time.",
+      "url": "https://en.wikipedia.org/wiki/LeBron_James",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/LeBron_James_%2851959977144%29_%28cropped2%29.jpg/330px-LeBron_James_%2851959977144%29_%28cropped2%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "score": 0.8,
+      "allTimeViews": 96291317,
+      "incomingLinks": 500,
+      "languages": 102
+    },
+    "2": {
+      "title": "Delaney & Bonnie",
+      "description": "American husband and wife music duo (1967–1972)",
+      "extract": "Delaney & Bonnie were an American duo of singer-songwriters Delaney Bramlett and Bonnie Bramlett. In 1969 and 1970, they fronted a rock/soul ensemble, Delaney & Bonnie and Friends, whose members at different times included Duane Allman, Gregg Allman, Eric Clapton, George Harrison, Leon Russell, Bobby Whitlock, Dave Mason, Steve Howe, Rita Coolidge, and King Curtis.",
+      "url": "https://en.wikipedia.org/wiki/Delaney_%26_Bonnie",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Delaney_%26_Bonnie.png/330px-Delaney_%26_Bonnie.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "score": 0.637,
+      "allTimeViews": 1967735,
+      "incomingLinks": 423,
+      "languages": 19
+    },
+    "3": {
+      "title": "Bobby Sheehan (ice hockey)",
+      "description": "American ice hockey player (1948–2026)",
+      "extract": "Robert Richard Sheehan was an American professional ice hockey player who played in the National Hockey League (NHL) and World Hockey Association (WHA) between 1969 and 1982 as a center.",
+      "url": "https://en.wikipedia.org/wiki/Bobby_Sheehan_(ice_hockey)",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/BobbySheehan.png/330px-BobbySheehan.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "score": 0.434,
+      "allTimeViews": 66899,
+      "incomingLinks": 60,
+      "languages": 5
+    },
+    "4": {
+      "title": "List of Soviet films of 1932",
+      "description": "",
+      "extract": "A list of films produced in the Soviet Union in 1932.",
+      "url": "https://en.wikipedia.org/wiki/List_of_Soviet_films_of_1932",
+      "thumbnail": null,
+      "score": 0.391,
+      "allTimeViews": 5954,
+      "incomingLinks": 98,
+      "languages": 3
+    },
+    "5": {
+      "title": "Todaka",
+      "description": "Surname list",
+      "extract": "Todaka is a Japanese surname. Notable people with the surname include:Hideki Todaka , Japanese boxer\nHiroki Todaka , Japanese footballer\nKazumi Totaka , composer for Nintendo",
+      "url": "https://en.wikipedia.org/wiki/Todaka",
+      "thumbnail": null,
+      "score": 0.169,
+      "allTimeViews": 894,
+      "incomingLinks": 1,
+      "languages": 1
+    }
+  }
+}
