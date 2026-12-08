@@ -1,0 +1,60 @@
+{
+  "date": "2026-12-09",
+  "levels": {
+    "1": {
+      "title": "Raphinha",
+      "description": "Brazilian footballer (born 1996)",
+      "extract": "Raphael Dias Belloli, known as Raphinha, is a Brazilian professional footballer who plays as a striker for La Liga club Barcelona, which he captains, and the Brazil national team. Considered one of the best players in the world, he is known for his pace, work rate, playmaking ability, and finishing.",
+      "url": "https://en.wikipedia.org/wiki/Raphinha",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Raphinha_Brazil_V_Morocco_13_June_2026-133_%28cropped%29.jpg/330px-Raphinha_Brazil_V_Morocco_13_June_2026-133_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "score": 0.705,
+      "allTimeViews": 5967594,
+      "incomingLinks": 236,
+      "languages": 59
+    },
+    "2": {
+      "title": "2024–25 Israeli Premier League",
+      "description": "Football league season",
+      "extract": "The 2024–25 Israeli Premier League, also known as Ligat TOTO Winner for sponsorship reasons, is the 26th season since the introduction of the Israeli Premier League in 1999 and the 83rd season of top-tier football in Israel.",
+      "url": "https://en.wikipedia.org/wiki/2024%E2%80%9325_Israeli_Premier_League",
+      "thumbnail": null,
+      "score": 0.565,
+      "allTimeViews": 105981,
+      "incomingLinks": 471,
+      "languages": 11
+    },
+    "3": {
+      "title": "Blessing scam",
+      "description": "Confidence scam against elderly people",
+      "extract": "The blessing scam, also called the ghost scam or jewelry scam, is a confidence trick typically perpetrated against elderly women of Chinese origin. The scam originated in China and Hong Kong and victims have fallen to it worldwide including in Chinatowns and overseas Chinese communities. The object of the scam is to persuade the victim to put valuables into a bag, which the perpetrator then secretly swaps for a different bag, enabling them to take the valuables.",
+      "url": "https://en.wikipedia.org/wiki/Blessing_scam",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/en/3/32/NZ_Police_Blessing_Scam_Warning_Poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "score": 0.431,
+      "allTimeViews": 62204,
+      "incomingLinks": 202,
+      "languages": 2
+    },
+    "4": {
+      "title": "Martin Sigmund",
+      "description": "Czech footballer",
+      "extract": "Martin Sigmund is a retired Czech football player, who played in the Czech First League for FK Teplice. His previous club was Banik Modlany, with the previous competition as Landesliga.",
+      "url": "https://en.wikipedia.org/wiki/Martin_Sigmund",
+      "thumbnail": null,
+      "score": 0.259,
+      "allTimeViews": 1630,
+      "incomingLinks": 4,
+      "languages": 3
+    },
+    "5": {
+      "title": "Joseph Wortick",
+      "description": null,
+      "extract": "Joseph Wortick was a Union Army soldier during the American Civil War. He received the Medal of Honor for gallantry during the Siege of Vicksburg on May 22, 1863. Variant spellings of the surname are Wartick and Wertick.",
+      "url": "https://en.wikipedia.org/wiki/Joseph_Wortick",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Wortick%2C_Joseph_%281837-1910%29_c1885_MoH_Winner_Public_Domain.jpg/330px-Wortick%2C_Joseph_%281837-1910%29_c1885_MoH_Winner_Public_Domain.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "score": 0.246,
+      "allTimeViews": 1752,
+      "incomingLinks": 11,
+      "languages": 1
+    }
+  }
+}
