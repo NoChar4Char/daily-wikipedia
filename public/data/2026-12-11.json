@@ -1,0 +1,60 @@
+{
+  "date": "2026-12-11",
+  "levels": {
+    "1": {
+      "title": "Lewis Hamilton",
+      "description": "British racing driver (born 1985)",
+      "extract": "Sir Lewis Carl Davidson Hamilton is a British racing driver who competes in Formula One for Ferrari. Hamilton has won a joint-record seven Formula One World Drivers' Championship titles—tied with Michael Schumacher—and holds the records for most wins (106), pole positions (105), and podium finishes (209), among others.",
+      "url": "https://en.wikipedia.org/wiki/Lewis_Hamilton",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Prime_Minister_Keir_Starmer_meets_Sir_Lewis_Hamilton_%2854566928382%29_%28cropped%29.jpg/330px-Prime_Minister_Keir_Starmer_meets_Sir_Lewis_Hamilton_%2854566928382%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "score": 0.87,
+      "allTimeViews": 48583427,
+      "incomingLinks": 3448,
+      "languages": 98
+    },
+    "2": {
+      "title": "Berastagi",
+      "description": "District in North Sumatra, Indonesia",
+      "extract": "Berastagi, is a town and district of Karo Regency situated on a crossroads on the main route linking the Karo highlands of Northern Sumatra to the coastal city of Medan. Berastagi town is located around 66 km (41 mi) south of Medan and about 1,300 m (4,265 ft) above sea level. The village rose to significance when Dutch settlers in Sumatra opened a boarding school there in the 1920s.",
+      "url": "https://en.wikipedia.org/wiki/Berastagi",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Tugu_Brastagi.jpg/330px-Tugu_Brastagi.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "score": 0.553,
+      "allTimeViews": 111535,
+      "incomingLinks": 179,
+      "languages": 16
+    },
+    "3": {
+      "title": "Madsen Pirie",
+      "description": "British researcher and author (born 1940)",
+      "extract": "Duncan Madsen Pirie is a British researcher and author. He is a co-founder and current president of the Adam Smith Institute, a UK neoliberal think tank which has been in operation since 1977.",
+      "url": "https://en.wikipedia.org/wiki/Madsen_Pirie",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Mads_Portrait_%283x4_cropped%29.jpg/330px-Mads_Portrait_%283x4_cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "score": 0.452,
+      "allTimeViews": 139393,
+      "incomingLinks": 56,
+      "languages": 6
+    },
+    "4": {
+      "title": "Prokash Karmakar",
+      "description": "Indian artist (1933–2014)",
+      "extract": "Prokash Karmakar was a preeminent Indian artist from Kolkata, West Bengal. His work is in the permanent collection of a number of museums and galleries throughout India, including the National Gallery of Modern Art, New Delhi and he is the recipient of numerous awards. Karmakar is best known for his landscapes and nudes, which are generally painted in vibrant colors with bold lines and intricate textures. His paintings reflect his perception and interpretation of nature, life, and form, without reference to religion. The Founder Member of the Society of Contemporary Artist, Kolkata, 1961 and that of the Calcutta Painters group, he has received more than ten prestigious awards between 1957 and 1999, including the Lalit Kala Akademi National Award in 1968 and the Abanindra Puraskar Award in 1999.",
+      "url": "https://en.wikipedia.org/wiki/Prokash_Karmakar",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Prokash_Karmakar_-_Kolkata_2012-10-03_0426.JPG/330px-Prokash_Karmakar_-_Kolkata_2012-10-03_0426.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "score": 0.348,
+      "allTimeViews": 12269,
+      "incomingLinks": 11,
+      "languages": 5
+    },
+    "5": {
+      "title": "Bahruz",
+      "description": "Name list",
+      "extract": "Bahruz is an Azerbaijani masculine given name. Notable people with the name include:Bahruz Kangarli (1892–1922), Azerbaijani artist\nBahruz Maharramov, Azerbaijani lawyer and politician\nBahruz Teymurov, Azerbaijani footballer",
+      "url": "https://en.wikipedia.org/wiki/Bahruz",
+      "thumbnail": null,
+      "score": 0.125,
+      "allTimeViews": 256,
+      "incomingLinks": 0,
+      "languages": 1
+    }
+  }
+}
