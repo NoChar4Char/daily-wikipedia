@@ -1,0 +1,60 @@
+{
+  "date": "2026-12-12",
+  "levels": {
+    "1": {
+      "title": "Catherine O'Hara",
+      "description": "Canadian and American actress (1954–2026)",
+      "extract": "Catherine Anne O'Hara was a Canadian and American actress and comedian whose career spanned 50 years. O'Hara started in sketch and improvisational comedy in film and television before taking dramatic roles to expand her career. She received various accolades including two Primetime Emmy Awards, a Golden Globe Award, and four Screen Actors Guild Awards. Her films have grossed more than US$4.3 billion worldwide. She was appointed an Officer of the Order of Canada in 2017.",
+      "url": "https://en.wikipedia.org/wiki/Catherine_O'Hara",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/1/16/CATHERINE_OHARA.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "score": 0.782,
+      "allTimeViews": 32439318,
+      "incomingLinks": 779,
+      "languages": 67
+    },
+    "2": {
+      "title": "Dihydroetorphine",
+      "description": "Opioid analgesic drug",
+      "extract": "Dihydroetorphine was developed by K. W. Bentley at McFarlan-Smith in the 1960s and is a potent opioid analgesic used mainly in China. It is a derivative of the better-known opioid etorphine, a very potent veterinary painkiller and anesthetic medication used primarily for the sedation of large animals such as elephants, giraffes, and rhinos.",
+      "url": "https://en.wikipedia.org/wiki/Dihydroetorphine",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Dihydroetorphine.svg/330px-Dihydroetorphine.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "score": 0.554,
+      "allTimeViews": 101194,
+      "incomingLinks": 604,
+      "languages": 8
+    },
+    "3": {
+      "title": "EML Kalev (1936)",
+      "description": "1936 Estonian ship",
+      "extract": "EML Kalev was one of two submarines of the Republic of Estonia launched in 1936 at Vickers and Armstrongs Ltd. in England. Her sister, Lembit, survived the Second World War.",
+      "url": "https://en.wikipedia.org/wiki/EML_Kalev_(1936)",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Kalev_class_submarine_Estonia.png/330px-Kalev_class_submarine_Estonia.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "score": 0.455,
+      "allTimeViews": 22017,
+      "incomingLinks": 53,
+      "languages": 10
+    },
+    "4": {
+      "title": "TJ OFC Gabčíkovo",
+      "description": "Football club",
+      "extract": "OFC Russel Gabčíkovo was a Slovak football team, based in the town of Gabčíkovo. The club was founded in 1923. In February 2013, the club was renamed OFK Russel Gabčíkovo, due to the club's new sponsor.",
+      "url": "https://en.wikipedia.org/wiki/TJ_OFC_Gab%C4%8D%C3%ADkovo",
+      "thumbnail": null,
+      "score": 0.4,
+      "allTimeViews": 9545,
+      "incomingLinks": 70,
+      "languages": 4
+    },
+    "5": {
+      "title": "Roy Rada",
+      "description": "American Professor emeritus of information systems (b. 1951)",
+      "extract": "Roy F Rada is a professor emeritus whose research in computer science and information systems \nappeared in journal articles from 1979 \ntill 2025.",
+      "url": "https://en.wikipedia.org/wiki/Roy_Rada",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/RoyRadaHead2018.jpg/330px-RoyRadaHead2018.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "score": 0.25,
+      "allTimeViews": 2815,
+      "incomingLinks": 10,
+      "languages": 1
+    }
+  }
+}
