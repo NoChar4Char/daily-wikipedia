@@ -1,0 +1,60 @@
+{
+  "date": "2026-12-13",
+  "levels": {
+    "1": {
+      "title": "Yitzhak Rabin",
+      "description": "Prime Minister of Israel (1974–1977; 1992–1995)",
+      "extract": "Yitzhak Rabin was an Israeli statesman and general who was the prime minister of Israel, having served from 1974 to 1977 and again from 1992 until his assassination in 1995. He was the first prime minister to have been born in the region of Palestine, at the time under British control.",
+      "url": "https://en.wikipedia.org/wiki/Yitzhak_Rabin",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Yitzhak_Rabin_1994_Portrait_%283x4_cropped%29.jpg/330px-Yitzhak_Rabin_1994_Portrait_%283x4_cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "score": 0.823,
+      "allTimeViews": 7035500,
+      "incomingLinks": 2040,
+      "languages": 99
+    },
+    "2": {
+      "title": "Polk County, Georgia",
+      "description": "County in Georgia, United States",
+      "extract": "Polk County is a county in the Northwest region of the U.S. state of Georgia. As of the 2020 census, the population was 42,853. The county seat is Cedartown. The county was created on December 20, 1851, by an act of the Georgia General Assembly and named after James K. Polk, the eleventh President of the United States. Polk County comprises the Cedartown, GA Metropolitan Statistical Area.",
+      "url": "https://en.wikipedia.org/wiki/Polk_County%2C_Georgia",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Courthouse_of_Polk_County%2C_Georgia.jpg/330px-Courthouse_of_Polk_County%2C_Georgia.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "score": 0.673,
+      "allTimeViews": 167190,
+      "incomingLinks": 540,
+      "languages": 49
+    },
+    "3": {
+      "title": "Ikermiut",
+      "description": "Place in Greenland, Kingdom of Denmark",
+      "extract": "Ikermiut is a former settlement in Avannaata municipality in northwestern Greenland. It was located on Ikermiut Island in the center of Inussulik Bay, a bay in the northern part of Upernavik Archipelago. The settlement was abandoned in 1954 in favor of more northerly settlements of Nuussuaq and Kullorsuaq, due to rough sea waves of Inussulik Bay overflowing the island.",
+      "url": "https://en.wikipedia.org/wiki/Ikermiut",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Inussulik-bay-ikermiut.jpg/330px-Inussulik-bay-ikermiut.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "score": 0.406,
+      "allTimeViews": 4553,
+      "incomingLinks": 78,
+      "languages": 5
+    },
+    "4": {
+      "title": "Parfenyevo, Parfenyevsky District, Kostroma Oblast",
+      "description": "Rural locality in Kostroma Oblast, Russia",
+      "extract": "Parfenyevo is a rural locality and the administrative center of Parfenyevsky District, Kostroma Oblast, Russia. Population: 2,870 (2010 census); 2,936 (2002 census); 3,032 (1989 Soviet census).",
+      "url": "https://en.wikipedia.org/wiki/Parfenyevo%2C_Parfenyevsky_District%2C_Kostroma_Oblast",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Parfenyevo_Church_0497.jpg/330px-Parfenyevo_Church_0497.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "score": 0.359,
+      "allTimeViews": 1300,
+      "incomingLinks": 7,
+      "languages": 13
+    },
+    "5": {
+      "title": "Rosidor",
+      "description": "French actor, playwright (17th century)",
+      "extract": "Jean Guillemay du Chesnay, called Rosidor, was a 17th-century French playwright and actor.",
+      "url": "https://en.wikipedia.org/wiki/Rosidor",
+      "thumbnail": null,
+      "score": 0.238,
+      "allTimeViews": 1453,
+      "incomingLinks": 4,
+      "languages": 2
+    }
+  }
+}
