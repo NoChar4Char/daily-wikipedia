@@ -1,0 +1,60 @@
+{
+  "date": "2026-12-14",
+  "levels": {
+    "1": {
+      "title": "Conor McGregor",
+      "description": "Irish mixed martial artist (born 1988)",
+      "extract": "Conor Anthony McGregor is an Irish professional mixed martial artist. He is a former Ultimate Fighting Championship (UFC) Featherweight and Lightweight Champion, becoming the first fighter to hold UFC championships in two weight classes simultaneously. He is one of only two male fighters in UFC history to have been ranked in three different weight classes: Featherweight, Lightweight, and Welterweight. He is also a former simultaneous Cage Warriors Fighting Championship (CWFC) Featherweight and Lightweight Champion.",
+      "url": "https://en.wikipedia.org/wiki/Conor_McGregor",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Conor_McGregor_2025.jpeg/330px-Conor_McGregor_2025.jpeg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "score": 0.791,
+      "allTimeViews": 69426886,
+      "incomingLinks": 865,
+      "languages": 66
+    },
+    "2": {
+      "title": "Ostend Manifesto",
+      "description": "1854 document on US-Spain relations",
+      "extract": "The Ostend Manifesto, also known as the Ostend Circular, was a document written in 1854 that described the rationale for the United States to purchase Cuba from Spain while implying that the U.S. should declare war if Spain refused. Cuba's annexation had long been a goal of U.S. slaveholding expansionists. At the national level, American leaders had been satisfied to have the island remain in weak Spanish hands so long as it did not pass to a stronger power such as Britain or France. The Ostend Manifesto proposed a shift in foreign policy, justifying the use of force to seize Cuba in the name of national security. It resulted from debates over slavery in the United States, manifest destiny, and the Monroe Doctrine, as slaveholders sought new territory for the expansion of slavery.",
+      "url": "https://en.wikipedia.org/wiki/Ostend_Manifesto",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/c/c6/PSoule.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "score": 0.601,
+      "allTimeViews": 427377,
+      "incomingLinks": 354,
+      "languages": 17
+    },
+    "3": {
+      "title": "New York State Route 96",
+      "description": "State highway near Finger Lakes, New York, US",
+      "extract": "New York State Route 96 (NY 96) is a 126.01-mile-long (202.79 km) northwest–southeast state highway in the Finger Lakes region of New York in the United States. The southern terminus of the route is at an interchange with I-86 in the Southern Tier village of Owego, Tioga County. Its northern terminus is at a junction with East Main Street in the city of Rochester, Monroe County. Between the two endpoints, NY 96 passes through the city of Ithaca and the villages of Waterloo, Victor, and Pittsford. NY 96 is signed north–south for its entire length, although most of the route in Ontario County travels in an east–west direction.",
+      "url": "https://en.wikipedia.org/wiki/New_York_State_Route_96",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/NY-96.svg/330px-NY-96.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "score": 0.435,
+      "allTimeViews": 36575,
+      "incomingLinks": 269,
+      "languages": 2
+    },
+    "4": {
+      "title": "John McKeown",
+      "description": "British singer",
+      "extract": "John McKeown is a solo artist based in London, England, signed to Beatroute Records. McKeown previously fronted rock group, Hero. After a European tour with Stereophonics and a number of tour dates in Los Angeles, Hero disbanded. John McKeown chose to pursue a solo career at the end of 2008.",
+      "url": "https://en.wikipedia.org/wiki/John_McKeown",
+      "thumbnail": null,
+      "score": 0.279,
+      "allTimeViews": 9635,
+      "incomingLinks": 14,
+      "languages": 1
+    },
+    "5": {
+      "title": "Pelkermeer Saltworks",
+      "description": "Saltworks on Bonaire in the Dutch Caribbean",
+      "extract": "The Pelkermeer Saltworks is a 6,851 ha saltern at the southern end of the island of Bonaire in the Caribbean Netherlands. Originally a series of natural shallow lagoons, it has been modified over centuries to enable salt production. It has been identified as an Important Bird Area (IBA) by BirdLife International. Within the saltern there is a 55 ha reserve established to protect a breeding colony of about 5,000 American flamingos. The IBA also supports populations of least, common, sandwich and royal terns, as well as large numbers of migratory waders. The saltern has been designated a Ramsar site as a wetland of international importance.",
+      "url": "https://en.wikipedia.org/wiki/Pelkermeer_Saltworks",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Plame%C5%88%C3%A1k_kub%C3%A1nsk%C3%BD_a_ml%C3%A1d%C4%9B.jpg/330px-Plame%C5%88%C3%A1k_kub%C3%A1nsk%C3%BD_a_ml%C3%A1d%C4%9B.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "score": 0.195,
+      "allTimeViews": 861,
+      "incomingLinks": 3,
+      "languages": 1
+    }
+  }
+}
