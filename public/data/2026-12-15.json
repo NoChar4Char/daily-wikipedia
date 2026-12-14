@@ -1,0 +1,60 @@
+{
+  "date": "2026-12-15",
+  "levels": {
+    "1": {
+      "title": "Manchester United F.C.",
+      "description": "Association football club in England",
+      "extract": "Manchester United Football Club, commonly referred to as Man United or simply United, is a professional football club based in Old Trafford, Greater Manchester, England. They compete in the Premier League, the top tier of English football. Manchester United are among the most successful football clubs in England, as well as one of the most successful football clubs in the world. Domestically, they have won a joint-record twenty top-flight league titles, thirteen FA Cups, six League Cups and a record twenty-one FA Community Shields. Additionally, in international football, they have won the European Cup/UEFA Champions League three times, and the UEFA Europa League, the European Cup Winners' Cup, the European Super Cup, the Intercontinental Cup and the FIFA Club World Cup once each.",
+      "url": "https://en.wikipedia.org/wiki/Manchester_United_F.C.",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/en/thumb/7/7a/Manchester_United_FC_crest.svg/330px-Manchester_United_FC_crest.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "score": 0.949,
+      "allTimeViews": 70858448,
+      "incomingLinks": 15111,
+      "languages": 138
+    },
+    "2": {
+      "title": "Dotted I (Cyrillic)",
+      "description": "Cyrillic letter",
+      "extract": "The dotted і, also called decimal i or soft-dotted i, is a letter of the Cyrillic script. It commonly represents the close front unrounded vowel, like the pronunciation of ⟨i⟩ in English \"machine\". It is used in the orthographies of Belarusian, Kazakh, Khakas, Komi, Carpathian Rusyn and Ukrainian and quite often, but not always, is the equivalent of the Cyrillic letter і (И и) as used in Russian and other languages. It was also used in Russian before the spelling reform of 1918.",
+      "url": "https://en.wikipedia.org/wiki/Dotted_I_(Cyrillic)",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Cyrillic_letter_dotted_I_-_uppercase_and_lowercase.svg/330px-Cyrillic_letter_dotted_I_-_uppercase_and_lowercase.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "score": 0.675,
+      "allTimeViews": 309034,
+      "incomingLinks": 340,
+      "languages": 57
+    },
+    "3": {
+      "title": "Delgerkhaan, Khentii",
+      "description": "District in Khentii Province, Mongolia",
+      "extract": "Delgerkhaan is a sum (district) of Khentii Province in Eastern Mongolia. Avraga Toson resort is 4 km west of the Delgerkhaan sum center. Kherlenbayan-Ulaan settlement is 38 km west of the Delgerkhaan sum center. In 2010, its population was 2,040.",
+      "url": "https://en.wikipedia.org/wiki/Delgerkhaan%2C_Khentii",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Delgerkhaan%2C_Khentii.png/330px-Delgerkhaan%2C_Khentii.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "score": 0.419,
+      "allTimeViews": 4546,
+      "incomingLinks": 27,
+      "languages": 12
+    },
+    "4": {
+      "title": "Timothy Cubbison",
+      "description": "American film producer",
+      "extract": "Timothy Cubbison is an American producer, director, writer and casting director, including for the video games Fallout 4, Life Is Strange and Rise of the Tomb Raider, and as the founder of the voice recording studio Horseless Cowboy.",
+      "url": "https://en.wikipedia.org/wiki/Timothy_Cubbison",
+      "thumbnail": null,
+      "score": 0.277,
+      "allTimeViews": 19342,
+      "incomingLinks": 10,
+      "languages": 1
+    },
+    "5": {
+      "title": "Steven I. Platt",
+      "description": "American judge (born 1947)",
+      "extract": "Steven I. Platt is a retired American judge who served in Maryland's state courts for nearly 30 years until his retirement in 2007, and has continued to serve as a recalled senior judge since that time. Platt has held numerous leadership positions within the judiciary itself, and on committees and other bodies affecting the judiciary and legal practice in Maryland. He is a national leader among business court judges.",
+      "url": "https://en.wikipedia.org/wiki/Steven_I._Platt",
+      "thumbnail": null,
+      "score": 0.188,
+      "allTimeViews": 1139,
+      "incomingLinks": 2,
+      "languages": 1
+    }
+  }
+}
