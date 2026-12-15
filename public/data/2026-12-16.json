@@ -1,0 +1,60 @@
+{
+  "date": "2026-12-16",
+  "levels": {
+    "1": {
+      "title": "J. R. R. Tolkien",
+      "description": "English writer and philologist (1892–1973)",
+      "extract": "John Ronald Reuel Tolkien was an English writer and academic philologist. He was the author of the high fantasy works The Hobbit (1937) and The Lord of the Rings (1954–1955).",
+      "url": "https://en.wikipedia.org/wiki/J._R._R._Tolkien",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/J._R._R._Tolkien%2C_ca._1925.jpg/330px-J._R._R._Tolkien%2C_ca._1925.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "score": 0.928,
+      "allTimeViews": 31394273,
+      "incomingLinks": 7526,
+      "languages": 165
+    },
+    "2": {
+      "title": "Hahnville, Louisiana",
+      "description": "Unincorporated community, St. Charles Parish",
+      "extract": "Hahnville is a census-designated place (CDP) in and the parish seat of St. Charles Parish, Louisiana, United States. The population was 2,792 at the 2000 census and 2,959 in 2020. It was founded by former governor Michael Hahn.",
+      "url": "https://en.wikipedia.org/wiki/Hahnville%2C_Louisiana",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Large_live_oak_near_Hahnville_Louisiana_circa_1938.jpg/330px-Large_live_oak_near_Hahnville_Louisiana_circa_1938.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "score": 0.555,
+      "allTimeViews": 51910,
+      "incomingLinks": 110,
+      "languages": 26
+    },
+    "3": {
+      "title": "Sebastian Englert",
+      "description": null,
+      "extract": "Father Sebastian Englert OFM Cap., was a Capuchin Franciscan friar, Roman Catholic priest, missionary, linguist and ethnologist from Germany. He is known for his pioneering work on Easter Island, where the Father Sebastian Englert Anthropological Museum is named after him.",
+      "url": "https://en.wikipedia.org/wiki/Sebastian_Englert",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/en/thumb/9/98/Englert_mulloy2.jpg/330px-Englert_mulloy2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "score": 0.431,
+      "allTimeViews": 21444,
+      "incomingLinks": 28,
+      "languages": 10
+    },
+    "4": {
+      "title": "Ysgol Gymraeg Dewi Sant, Llanelli",
+      "description": "Welsh-medium school in Llanelli, Wales",
+      "extract": "\nYsgol Gymraeg Dewi Sant, Llanelli, Wales, was the first Welsh medium school to be run by a local authority. It was opened by Miss Olwen Williams on Saint David's Day 1947. The school was run in the Zion chapel school room.",
+      "url": "https://en.wikipedia.org/wiki/Ysgol_Gymraeg_Dewi_Sant%2C_Llanelli",
+      "thumbnail": null,
+      "score": 0.256,
+      "allTimeViews": 3137,
+      "incomingLinks": 5,
+      "languages": 2
+    },
+    "5": {
+      "title": "Hunan International Convention & Exhibition Center",
+      "description": "Modern architecture in Hunan, China",
+      "extract": "Hunan International Convention & Exhibition Center (HICEC) is a large-scale exhibition venue located in Kaifu District of Changsha, Hunan, China.",
+      "url": "https://en.wikipedia.org/wiki/Hunan_International_Convention_%26_Exhibition_Center",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/201906_Hunan_International_Convention_%26_Exhibition_Center.jpg/330px-201906_Hunan_International_Convention_%26_Exhibition_Center.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "score": 0.233,
+      "allTimeViews": 331,
+      "incomingLinks": 2,
+      "languages": 4
+    }
+  }
+}
