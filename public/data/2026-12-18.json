@@ -1,0 +1,60 @@
+{
+  "date": "2026-12-18",
+  "levels": {
+    "1": {
+      "title": "Claudia Sheinbaum",
+      "description": "President of Mexico since 2024",
+      "extract": "Claudia Sheinbaum Pardo is a Mexican politician, energy and climate change scientist, and academic who has been serving as the 66th president of Mexico since 2024. She is the first woman and the first person of Jewish heritage to hold the office. A member of the National Regeneration Movement (Morena), she previously served as Head of Government of Mexico City from 2018 to 2023. In 2026, Forbes ranked Sheinbaum as the fourth most powerful woman in the world.",
+      "url": "https://en.wikipedia.org/wiki/Claudia_Sheinbaum",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Claudia_Sheinbaum_%282025%29_%28cropped%29.jpg/330px-Claudia_Sheinbaum_%282025%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "score": 0.736,
+      "allTimeViews": 9768286,
+      "incomingLinks": 212,
+      "languages": 90
+    },
+    "2": {
+      "title": "Just Married",
+      "description": "2003 film by Shawn Levy",
+      "extract": "Just Married is a 2003 romantic comedy film directed by Shawn Levy, written by Sam Harper, and stars Ashton Kutcher and Brittany Murphy as a young newlywed couple from different social classes who take their honeymoon to Europe, where obstacles challenge their ability to sustain their marriage. Released by 20th Century Fox on January 10, 2003, the film was successful at the box office despite being critically panned.",
+      "url": "https://en.wikipedia.org/wiki/Just_Married",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/en/1/13/Just_Married_%282003_film%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "score": 0.611,
+      "allTimeViews": 1701897,
+      "incomingLinks": 114,
+      "languages": 28
+    },
+    "3": {
+      "title": "Brad Wood",
+      "description": "American record producer",
+      "extract": "Brad Wood is an American record producer and sound engineer based in Los Angeles. He has produced and engineered many albums in the rock subgenres of alternative rock and indie rock.",
+      "url": "https://en.wikipedia.org/wiki/Brad_Wood",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Brad_Wood-_Seagrass_Studio.jpg/330px-Brad_Wood-_Seagrass_Studio.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "score": 0.453,
+      "allTimeViews": 112745,
+      "incomingLinks": 115,
+      "languages": 4
+    },
+    "4": {
+      "title": "Max Pinlig",
+      "description": "2008 Danish film",
+      "extract": "Max Pinlig is a 2008 Danish film directed by Lotte Svendsen from a screenplay by Tommy Bredsted, Mette Horn and Lotte Svendsen, based on the Danish children's tv series Max that aired on DR1 from 2007 to 2008. It won the Robert Award for Best Children's Film at the 26th Robert Awards.",
+      "url": "https://en.wikipedia.org/wiki/Max_Pinlig",
+      "thumbnail": null,
+      "score": 0.331,
+      "allTimeViews": 2207,
+      "incomingLinks": 19,
+      "languages": 4
+    },
+    "5": {
+      "title": "Annaborg",
+      "description": "Building in Hillerød, Denmark",
+      "extract": "Annaborg, formerly also known as Amtsstuegården, is a Neoclassical building from 1783 now operated as a venue for temporary art exhibitions in Hillerød, Denmark. It is located adjacent to Frederiksborg Castle and was until 1939 home to the headquarters of Frederiksborg County. It was listed in the Danish registry of protected buildings and places in 1945.",
+      "url": "https://en.wikipedia.org/wiki/Annaborg",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Annaborg_01.jpg/330px-Annaborg_01.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "score": 0.181,
+      "allTimeViews": 719,
+      "incomingLinks": 2,
+      "languages": 1
+    }
+  }
+}
