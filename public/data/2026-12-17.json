@@ -1,0 +1,60 @@
+{
+  "date": "2026-12-17",
+  "levels": {
+    "1": {
+      "title": "2026",
+      "description": "Current calendar year",
+      "extract": "2026 (MMXXVI) is the current year, and is a common year starting on Thursday of the Gregorian calendar, the 2026th year of the Common Era (CE) and Anno Domini (AD) designations, the 26th year of the 3rd millennium and the 21st century, and the 7th year of the 2020s decade. ",
+      "url": "https://en.wikipedia.org/wiki/2026",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Earthset_%28art002e009288%29.jpg/330px-Earthset_%28art002e009288%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "score": 0.811,
+      "allTimeViews": 4247289,
+      "incomingLinks": 634,
+      "languages": 177
+    },
+    "2": {
+      "title": "Urumi",
+      "description": "Indian whip-sword",
+      "extract": "An urumi is an Indian sword with a flexible, whip-like blade, secretly worn around the waist. Originating in modern-day Kerala, a state in southwestern India, it is thought to have existed from as early as the Sangam period.",
+      "url": "https://en.wikipedia.org/wiki/Urumi",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Welding_Urumi.jpg/330px-Welding_Urumi.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "score": 0.598,
+      "allTimeViews": 1471526,
+      "incomingLinks": 206,
+      "languages": 17
+    },
+    "3": {
+      "title": "Chest Fever",
+      "description": "1968 song by The Band",
+      "extract": "\"Chest Fever\" is a song recorded by the Band on its 1968 debut, Music from Big Pink. It is, according to Peter Viney, a historian of the group, the album track that has appeared on the most subsequent live albums and compilations, second only to \"The Weight\".",
+      "url": "https://en.wikipedia.org/wiki/Chest_Fever",
+      "thumbnail": null,
+      "score": 0.442,
+      "allTimeViews": 162793,
+      "incomingLinks": 112,
+      "languages": 3
+    },
+    "4": {
+      "title": "UEFA Euro 96 England",
+      "description": "1996 video game",
+      "extract": "UEFA Euro 96 England is an association football video game developed by Gremlin Interactive and published by Sega for MS-DOS and the Sega Saturn in 1996. The title is an officially licensed tie in with the football tournament of the same name.",
+      "url": "https://en.wikipedia.org/wiki/UEFA_Euro_96_England",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/en/a/a9/UEFAEuro96England_cover.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "score": 0.393,
+      "allTimeViews": 12702,
+      "incomingLinks": 52,
+      "languages": 4
+    },
+    "5": {
+      "title": "The Troubles in Lurgan",
+      "description": "Incidents in Lurgan, Northern Ireland during the Troubles",
+      "extract": "\nThe Troubles in Lurgan recounts incidents during the Troubles in Lurgan, County Armagh, Northern Ireland.",
+      "url": "https://en.wikipedia.org/wiki/The_Troubles_in_Lurgan",
+      "thumbnail": null,
+      "score": 0.247,
+      "allTimeViews": 36032,
+      "incomingLinks": 3,
+      "languages": 1
+    }
+  }
+}
