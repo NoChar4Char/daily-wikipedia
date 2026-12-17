@@ -1,0 +1,60 @@
+{
+  "date": "2026-12-19",
+  "levels": {
+    "1": {
+      "title": "Mary Steenburgen",
+      "description": "American actress (born 1953)",
+      "extract": "Mary Nell Steenburgen is an American actress, comedian, singer, and songwriter. After studying at New York's Neighborhood Playhouse in the 1970s, she made her professional acting debut in the Western comedy film Goin' South (1978). Steenburgen went on to earn critical acclaim for her role in Time After Time (1979) and Jonathan Demme's comedy-drama film Melvin and Howard (1980), for which she received the Golden Globe Award for Best Supporting Actress – Motion Picture and the Academy Award for Best Supporting Actress.",
+      "url": "https://en.wikipedia.org/wiki/Mary_Steenburgen",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Mary_Steenburgen_in_2009.jpg/330px-Mary_Steenburgen_in_2009.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "score": 0.764,
+      "allTimeViews": 21694829,
+      "incomingLinks": 795,
+      "languages": 55
+    },
+    "2": {
+      "title": "Châteauguay",
+      "description": "City in Quebec, Canada",
+      "extract": "Châteauguay is an off-island suburb of Montreal, in southwestern Quebec, located on both the Châteauguay River and Lac St-Louis, which is a section of the St. Lawrence River. The population of the city of Châteauguay at the 2021 Census was 50,815, and the population centre was 75,891.",
+      "url": "https://en.wikipedia.org/wiki/Ch%C3%A2teauguay",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/%C3%89glise_Saint-Joachim_%285%29.jpg/330px-%C3%89glise_Saint-Joachim_%285%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "score": 0.629,
+      "allTimeViews": 239997,
+      "incomingLinks": 364,
+      "languages": 29
+    },
+    "3": {
+      "title": "Jorge Macri",
+      "description": "Chief of Government of Buenos Aires (born 1965)",
+      "extract": "Jorge Macri is an Argentine politician who is the Chief of Government of Buenos Aires since 7 December 2023, and previously served as Minister of Government of Buenos Aires from 2021 to 2023. He is the cousin of former president Mauricio Macri.",
+      "url": "https://en.wikipedia.org/wiki/Jorge_Macri",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Jorge_Macri%2C_Teatro_Col%C3%B3n_%28cropped%29.jpg/330px-Jorge_Macri%2C_Teatro_Col%C3%B3n_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "score": 0.458,
+      "allTimeViews": 61085,
+      "incomingLinks": 70,
+      "languages": 7
+    },
+    "4": {
+      "title": "Édouard Dethier",
+      "description": null,
+      "extract": "Edouard Charles Louis Dethier was a Belgian classical violinist and teacher. He was a soloist with the New York Philharmonic and New York Symphony orchestras as well as extensively touring the United States and Canada as a recitalist. From 1906, he also taught violin at the Juilliard School. Amongst his many distinguished pupils there was Robert Mann. He was the brother of Gaston Dethier, a noted organist and pianist, and likewise a teacher at Juilliard for many years.",
+      "url": "https://en.wikipedia.org/wiki/%C3%89douard_Dethier",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Dethier%2C_Edouard_and_Gaston.jpg/330px-Dethier%2C_Edouard_and_Gaston.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "score": 0.333,
+      "allTimeViews": 3373,
+      "incomingLinks": 26,
+      "languages": 3
+    },
+    "5": {
+      "title": "Tim Shea Falls",
+      "description": "Waterfall in Bunya Mountains, Australia",
+      "extract": "Tim Shea Falls is a waterfall on Tim Shea Creek, a tributary of the Burnett River, in Queensland, Australia. The waterfall is located within the Bunya Mountains National Park, in the South Burnett Region, near the village of Dandabah in the Bunya Mountains. Like other waterfalls in the area, Tim Shea Falls is surrounded by dense bush and pine forest.",
+      "url": "https://en.wikipedia.org/wiki/Tim_Shea_Falls",
+      "thumbnail": null,
+      "score": 0.213,
+      "allTimeViews": 3126,
+      "incomingLinks": 3,
+      "languages": 1
+    }
+  }
+}
