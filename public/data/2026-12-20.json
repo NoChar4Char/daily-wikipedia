@@ -1,0 +1,60 @@
+{
+  "date": "2026-12-20",
+  "levels": {
+    "1": {
+      "title": "House of Lords",
+      "description": "Upper house of the UK Parliament",
+      "extract": "The House of Lords is the upper house of the Parliament of the United Kingdom. Like the lower house, the House of Commons, it meets in the Palace of Westminster in London, England. Its origins lie in the early 11th century and the emergence of bicameralism in the 14th century.",
+      "url": "https://en.wikipedia.org/wiki/House_of_Lords",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/House_of_Lords_debates_situation_in_Ukraine_%2851902242817%29.jpg/330px-House_of_Lords_debates_situation_in_Ukraine_%2851902242817%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "score": 0.873,
+      "allTimeViews": 11759177,
+      "incomingLinks": 10397,
+      "languages": 74
+    },
+    "2": {
+      "title": "Kilogram-force",
+      "description": "Weight on earth of a one-kilogram mass",
+      "extract": "The kilogram-force, or kilopond, is a non-standard gravitational metric unit of force. It is not accepted for use with the International System of Units (SI) and is deprecated for most uses, superseded by the newton. The kilogram-force is equal to the magnitude of the force exerted on one kilogram of mass in a 9.80665 m/s2 gravitational field. That is, it is the weight of a kilogram under standard gravity. One kilogram-force is defined as 9.80665 N. Similarly, a gram-force is 9.80665 mN, and a milligram-force is 9.80665 μN.",
+      "url": "https://en.wikipedia.org/wiki/Kilogram-force",
+      "thumbnail": null,
+      "score": 0.686,
+      "allTimeViews": 1082926,
+      "incomingLinks": 449,
+      "languages": 44
+    },
+    "3": {
+      "title": "Everyone's Darling Has a Secret",
+      "description": "Japanese manga series and its adaptation(s)",
+      "extract": "Everyone's Darling Has a Secret  is a Japanese manga series written and illustrated by Kashiko Amane. It originally began a preview serialization in Hakusensha's Young Animal magazine in July 2022, before beginning serialization in Hakusensha's Manga Park and Young Animal Web services in September 2022. The series has been compiled into ten volumes as of October 2026. An anime television series adaptation produced by Gekkou is set to premiere in April 2027.",
+      "url": "https://en.wikipedia.org/wiki/Everyone's_Darling_Has_a_Secret",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/en/8/86/Everyone%27s_Darling_Has_a_Secret_volume_1_cover.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "score": 0.429,
+      "allTimeViews": 6652,
+      "incomingLinks": 95,
+      "languages": 6
+    },
+    "4": {
+      "title": "Hurling Club",
+      "description": "Argentine sports club",
+      "extract": "Hurling Club is an Argentine sports club, located in Hurlingham, Buenos Aires. As its name implies, the club was established in 1922 as a hurling team. Other disciplines hosted by Hurling are field hockey, Gaelic football, and rugby union.",
+      "url": "https://en.wikipedia.org/wiki/Hurling_Club",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/en/0/0a/Hurling_club_logo.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "score": 0.37,
+      "allTimeViews": 24705,
+      "incomingLinks": 55,
+      "languages": 2
+    },
+    "5": {
+      "title": "Stephanomenyllus",
+      "description": "Species of beetle",
+      "extract": "Stephanomenyllus quadricostulatus is a species of beetle in the family Cerambycidae. It is the only species in the genus Stephanomenyllus. The species was described by Stephan von Breuning in 1980.",
+      "url": "https://en.wikipedia.org/wiki/Stephanomenyllus",
+      "thumbnail": null,
+      "score": 0.185,
+      "allTimeViews": 60,
+      "incomingLinks": 3,
+      "languages": 2
+    }
+  }
+}
