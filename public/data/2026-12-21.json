@@ -1,0 +1,60 @@
+{
+  "date": "2026-12-21",
+  "levels": {
+    "1": {
+      "title": "Blade Runner 2049",
+      "description": "2017 film by Denis Villeneuve",
+      "extract": "Blade Runner 2049 is a 2017 American science fiction-thriller film directed by Denis Villeneuve from a screenplay by Hampton Fancher and Michael Green, based on a story by Fancher. A sequel to Blade Runner (1982), the film stars Ryan Gosling and Harrison Ford, with Ana de Armas, Sylvia Hoeks, Robin Wright, Mackenzie Davis, Dave Bautista, and Jared Leto in supporting roles. Ford and Edward James Olmos reprise their roles from the previous film as Rick Deckard and Gaff, respectively. Gosling plays K, a \"blade runner\" who uncovers a secret that threatens to destabilize society and the course of civilization.",
+      "url": "https://en.wikipedia.org/wiki/Blade_Runner_2049",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/en/9/9b/Blade_Runner_2049_poster.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "score": 0.776,
+      "allTimeViews": 30700105,
+      "incomingLinks": 962,
+      "languages": 55
+    },
+    "2": {
+      "title": "Barium bromide",
+      "description": "Chemical compound",
+      "extract": "Barium bromide is the chemical compound with the formula BaBr2. It is ionic and hygroscopic in nature.",
+      "url": "https://en.wikipedia.org/wiki/Barium_bromide",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Barium-bromide-xtal-packing-3x3x3-3D-sf.png/330px-Barium-bromide-xtal-packing-3x3x3-3D-sf.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "score": 0.585,
+      "allTimeViews": 192514,
+      "incomingLinks": 149,
+      "languages": 26
+    },
+    "3": {
+      "title": "Alpine Club classification of the Eastern Alps",
+      "description": null,
+      "extract": "The Alpine Club classification of the Eastern Alps is a common division of the Eastern Alps into 75 mountain ranges, based on the Moriggl Classification (ME) first published in 1924 by the German and Austrian Alpine Club. The present-day division established for the German-speaking world was compiled by the German, Austrian and South Tyrol Alpine Clubs and published in 1984 and is also used for the basic numbering of Alpine Club maps for mountaineering.",
+      "url": "https://en.wikipedia.org/wiki/Alpine_Club_classification_of_the_Eastern_Alps",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/AVE_Ostalpen.png/330px-AVE_Ostalpen.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "score": 0.476,
+      "allTimeViews": 31250,
+      "incomingLinks": 145,
+      "languages": 7
+    },
+    "4": {
+      "title": "Alexander Griffith",
+      "description": "Welsh royalist cleric (died 1676)",
+      "extract": "\nAlexander Griffith was a Welsh divine, a royalist and author.",
+      "url": "https://en.wikipedia.org/wiki/Alexander_Griffith",
+      "thumbnail": null,
+      "score": 0.27,
+      "allTimeViews": 26744,
+      "incomingLinks": 7,
+      "languages": 1
+    },
+    "5": {
+      "title": "Ankyloceras",
+      "description": "Extinct genus of molluscs",
+      "extract": "Ankyloceras is a genus of Early Devonian cephalopods included in the oncocerid family Karoceratidae. The type species, Ankyloceras nesnayamiense named by Zhuravleva, 1974, comes from Nova Zemlya in Russia. Other species have been found in Japan, Morocco, and Russia.",
+      "url": "https://en.wikipedia.org/wiki/Ankyloceras",
+      "thumbnail": null,
+      "score": 0.238,
+      "allTimeViews": 1194,
+      "incomingLinks": 10,
+      "languages": 1
+    }
+  }
+}
