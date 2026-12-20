@@ -1,0 +1,60 @@
+{
+  "date": "2026-12-22",
+  "levels": {
+    "1": {
+      "title": "Brad Bird",
+      "description": "American filmmaker, animator, and voice actor (born 1957)",
+      "extract": "Philip Bradley Bird is an American filmmaker, animator, and voice actor. The recipient of two Academy Awards, two BAFTA Awards and ten Annie Awards, he developed an interest in the art of animation early on, and completed his first short subject by age 14. Bird sent the film to Walt Disney Productions, leading to an apprenticeship from the studio's Nine Old Men. He attended the California Institute of the Arts in the late 1970s, and worked for Disney shortly thereafter.",
+      "url": "https://en.wikipedia.org/wiki/Brad_Bird",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Brad_Bird_2018.jpg/330px-Brad_Bird_2018.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "score": 0.722,
+      "allTimeViews": 5759301,
+      "incomingLinks": 747,
+      "languages": 40
+    },
+    "2": {
+      "title": "Genta Miura",
+      "description": "Japanese footballer",
+      "extract": "Genta Miura  is a Japanese footballer who is the captain of J1 League side Gamba Osaka. He is also a Japanese international and his regular playing position is centre back.",
+      "url": "https://en.wikipedia.org/wiki/Genta_Miura",
+      "thumbnail": null,
+      "score": 0.586,
+      "allTimeViews": 52402,
+      "incomingLinks": 95,
+      "languages": 45
+    },
+    "3": {
+      "title": "Liaoning Television",
+      "description": "Chinese telecommunications company",
+      "extract": "Liaoning Radio and Television or LRTV is a telecommunications company based in Shenyang, Liaoning province, China.",
+      "url": "https://en.wikipedia.org/wiki/Liaoning_Television",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Fernsehturm_Shenyang.jpg/330px-Fernsehturm_Shenyang.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "score": 0.421,
+      "allTimeViews": 16102,
+      "incomingLinks": 102,
+      "languages": 4
+    },
+    "4": {
+      "title": "Artúr Feilitzsch",
+      "description": "Hungarian politician (1859–1925)",
+      "extract": "Baron Artúr Feilitzsch was a Hungarian politician, who served as Minister of Agriculture between 1905 and 1906.",
+      "url": "https://en.wikipedia.org/wiki/Art%C3%BAr_Feilitzsch",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Feilitzsch_Art%C3%BAr_1905.jpg/330px-Feilitzsch_Art%C3%BAr_1905.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "score": 0.394,
+      "allTimeViews": 2112,
+      "incomingLinks": 76,
+      "languages": 5
+    },
+    "5": {
+      "title": "Joseph Victor Patterson",
+      "description": "Canadian politician",
+      "extract": "Joseph Victor Patterson was a farmer and political figure in Saskatchewan. He represented Milestone in the Legislative Assembly of Saskatchewan from 1929 to 1934 as an independent member.",
+      "url": "https://en.wikipedia.org/wiki/Joseph_Victor_Patterson",
+      "thumbnail": null,
+      "score": 0.25,
+      "allTimeViews": 1337,
+      "incomingLinks": 6,
+      "languages": 2
+    }
+  }
+}
