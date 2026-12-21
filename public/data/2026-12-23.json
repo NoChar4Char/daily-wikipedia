@@ -1,0 +1,60 @@
+{
+  "date": "2026-12-23",
+  "levels": {
+    "1": {
+      "title": "Charlotte Rampling",
+      "description": "English actress (born 1946)",
+      "extract": "Tessa Charlotte Rampling is an English actress. An icon of the Swinging Sixties, she began her career as a model. She was cast in the role of Meredith in the 1966 film Georgy Girl, which starred Lynn Redgrave. She soon began making French and Italian arthouse films, notably Luchino Visconti's The Damned (1969) and Liliana Cavani's The Night Porter (1974). She went on to star in many European and English-language films, including Stardust Memories (1980), The Verdict (1982), Long Live Life (1984), and The Wings of the Dove (1997). In the 2000s, she became the muse of French director François Ozon, appearing in several of his films, notably Under the Sand (2000), Swimming Pool (2003) and Young & Beautiful (2013). On television, she is known for her role as Dr. Evelyn Vogel in Dexter (2013).",
+      "url": "https://en.wikipedia.org/wiki/Charlotte_Rampling",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Father_Mother_Sister_Brother-69514_%28Charlotte_Rampling%29.jpg/330px-Father_Mother_Sister_Brother-69514_%28Charlotte_Rampling%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "score": 0.818,
+      "allTimeViews": 8642489,
+      "incomingLinks": 1101,
+      "languages": 123
+    },
+    "2": {
+      "title": "Lindsey Hunter",
+      "description": "American basketball player and coach (born 1970)",
+      "extract": "Lindsey Benson Hunter Jr. is an American former professional basketball player and coach. He played in the National Basketball Association (NBA) from 1993 to 2010, spending most of his career with the Detroit Pistons. He was also the interim head coach of the Phoenix Suns in 2013. Most recently, he served as the head coach at Mississippi Valley State. In 2025 he was Head Coach of the Sparta Spartans for a few months.",
+      "url": "https://en.wikipedia.org/wiki/Lindsey_Hunter",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/3/34/Lindsey_Hunter_in_2009.jpeg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "score": 0.612,
+      "allTimeViews": 466244,
+      "incomingLinks": 315,
+      "languages": 21
+    },
+    "3": {
+      "title": "AMD K12",
+      "description": "2017 unreleased computer chip design",
+      "extract": "K12 was to be AMD's first custom microarchitecture based on the ARMv8-A (AArch64) instruction set with a planned release in 2017. Its predecessor, the Opteron A1100 series, also ARMv8-A, used ARM Cortex-A57 cores. As of 2023 the product has officially been canceled.",
+      "url": "https://en.wikipedia.org/wiki/AMD_K12",
+      "thumbnail": null,
+      "score": 0.5,
+      "allTimeViews": 198926,
+      "incomingLinks": 78,
+      "languages": 10
+    },
+    "4": {
+      "title": "1909 Iowa State Cyclones football team",
+      "description": "American college football season",
+      "extract": "The 1909 Iowa State Cyclones football team represented Iowa State College of Agricultural and Mechanic Arts in the Missouri Valley Conference during the 1909 college football season. In their third season under head coach Clyde Williams, the Cyclones compiled a 4–4 record, tied for fifth place in the conference, and outscored their opponents by a combined total of 82 to 62. W.H. Willmarth was the team captain.",
+      "url": "https://en.wikipedia.org/wiki/1909_Iowa_State_Cyclones_football_team",
+      "thumbnail": null,
+      "score": 0.343,
+      "allTimeViews": 1864,
+      "incomingLinks": 149,
+      "languages": 1
+    },
+    "5": {
+      "title": "Cora canari",
+      "description": "Species of lichen",
+      "extract": "Cora canari is a rare species of basidiolichen in the family Hygrophoraceae. It was formally described as a new species in 2016 by Freddy Nugra, Manuela Dal Forno, and Robert Lücking. The specific epithet canari refers to the Cañari people of pre-Incan Ecuador. The lichen is only known to occur at the type locality in the Morona-Santiago Province of Ecuador, where it grows as an epiphyte on tree trunks and branches. It forms small rosettes up to 5 cm across with emerald-green to blue-green lobes that have wavy surfaces and thin, rolled-in grey margins.",
+      "url": "https://en.wikipedia.org/wiki/Cora_canari",
+      "thumbnail": null,
+      "score": 0.224,
+      "allTimeViews": 512,
+      "incomingLinks": 4,
+      "languages": 2
+    }
+  }
+}
