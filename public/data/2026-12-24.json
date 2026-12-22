@@ -1,0 +1,60 @@
+{
+  "date": "2026-12-24",
+  "levels": {
+    "1": {
+      "title": "Vanessa Williams",
+      "description": "American singer, actress and 1984 Miss America (born 1963)",
+      "extract": "Vanessa Lynn Williams is an American singer, actress, model, producer and dancer. She gained recognition as the first Black woman to win the Miss America title when she was crowned Miss America 1984. She would later resign her title amid a media controversy surrounding nude photographs published in Penthouse magazine. Thirty-two years later, Williams was offered a public apology during the Miss America 2016 pageant for the events.",
+      "url": "https://en.wikipedia.org/wiki/Vanessa_Williams",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/VanessaWilliams-byPhilipRomano.jpg/330px-VanessaWilliams-byPhilipRomano.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "score": 0.788,
+      "allTimeViews": 12775309,
+      "incomingLinks": 1795,
+      "languages": 55
+    },
+    "2": {
+      "title": "Relic Entertainment",
+      "description": "Canadian video game developer",
+      "extract": "Relic Entertainment Inc. is a Canadian video game developer based in Vancouver, founded in 1997. The studio specializes in real-time strategy games and is known for series such as Homeworld, Warhammer 40,000: Dawn of War and Company of Heroes. Acquired by THQ in 2004, the company was sold to Sega on January 22, 2013, as part of THQ's bankruptcy and operated under its European division. By May 2024, Relic had secured a partnership with an external investment group, allowing it to split from Sega and operate independently.",
+      "url": "https://en.wikipedia.org/wiki/Relic_Entertainment",
+      "thumbnail": null,
+      "score": 0.614,
+      "allTimeViews": 996386,
+      "incomingLinks": 330,
+      "languages": 18
+    },
+    "3": {
+      "title": "Eshmenan Talem",
+      "description": "Village in Gilan province, Iran",
+      "extract": "Eshmenan Talem is a village in Kateh Sar-e Khomam Rural District of the Central District in Khomam County, Gilan province, Iran.",
+      "url": "https://en.wikipedia.org/wiki/Eshmenan_Talem",
+      "thumbnail": null,
+      "score": 0.499,
+      "allTimeViews": 1742,
+      "incomingLinks": 326,
+      "languages": 12
+    },
+    "4": {
+      "title": "Mattias Borg",
+      "description": "Swedish badminton player (born 1991)",
+      "extract": "Mattias Borg is a Swedish badminton player.",
+      "url": "https://en.wikipedia.org/wiki/Mattias_Borg",
+      "thumbnail": null,
+      "score": 0.367,
+      "allTimeViews": 5949,
+      "incomingLinks": 35,
+      "languages": 4
+    },
+    "5": {
+      "title": "Niaz Ali Naji",
+      "description": "Pakistani footballer (born 1946)",
+      "extract": "Sheikh Niaz Ali Naji was a Pakistani former footballer who played as a winger. Ali represented the Pakistan national team at 1976.",
+      "url": "https://en.wikipedia.org/wiki/Niaz_Ali_Naji",
+      "thumbnail": null,
+      "score": 0.225,
+      "allTimeViews": 346,
+      "incomingLinks": 5,
+      "languages": 2
+    }
+  }
+}
