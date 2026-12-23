@@ -1,0 +1,60 @@
+{
+  "date": "2026-12-25",
+  "levels": {
+    "1": {
+      "title": "Paul Rudd",
+      "description": "American actor (born 1969)",
+      "extract": "Paul Stephen Rudd is a British-American actor. Rudd studied theatre at the University of Kansas and the American Academy of Dramatic Arts before making his acting debut in 1991. He was included on the Forbes Celebrity 100 list in 2019, and was named People magazine's \"Sexiest Man Alive\" in 2021. The accolades he has received include a Critics' Choice Television Award, alongside nominations for two Actor Awards, a Golden Globe Award, and two Primetime Emmy Awards.",
+      "url": "https://en.wikipedia.org/wiki/Paul_Rudd",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Paul_Rudd_at_the_2026_New_York_Film_Festival-003.jpg/330px-Paul_Rudd_at_the_2026_New_York_Film_Festival-003.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "score": 0.803,
+      "allTimeViews": 31198414,
+      "incomingLinks": 1160,
+      "languages": 73
+    },
+    "2": {
+      "title": "Orthographic map projection",
+      "description": "Azimuthal perspective map projection",
+      "extract": "Orthographic projection in cartography has been used since antiquity. Like the stereographic projection and gnomonic projection, orthographic projection is a perspective projection in which the sphere is projected onto a tangent plane or secant plane. The point of perspective for the orthographic projection is at infinite distance. It depicts a hemisphere of the globe as it appears from outer space, where the horizon is a great circle. The shapes and areas are distorted, particularly near the edges.",
+      "url": "https://en.wikipedia.org/wiki/Orthographic_map_projection",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Orthographic_projection_SW.jpg/330px-Orthographic_projection_SW.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "score": 0.551,
+      "allTimeViews": 69735,
+      "incomingLinks": 185,
+      "languages": 17
+    },
+    "3": {
+      "title": "Badminton New Zealand",
+      "description": "National sports association",
+      "extract": "Badminton New Zealand is the badminton organisation in New Zealand which was established in 1927 under the stewardship of Archdeacon Ralph Creed Meredith of Whanganui, one of its first champions, and became a founding member of Badminton World Federation in 1934. It was incorporated on 26 May 1938 and responsible for promotion and development of badminton in New Zealand. Badminton New Zealand has 27 regional member associations and also organises the New Zealand Open badminton tournament.",
+      "url": "https://en.wikipedia.org/wiki/Badminton_New_Zealand",
+      "thumbnail": null,
+      "score": 0.417,
+      "allTimeViews": 153421,
+      "incomingLinks": 97,
+      "languages": 2
+    },
+    "4": {
+      "title": "Michael Ward (bishop)",
+      "description": "English Anglican bishop and academic",
+      "extract": "'Michael Ward (1643-1681) was an English 17th-century Anglican bishop and academic who served as the 12th Provost of Trinity College Dublin from 1675 to 1678.",
+      "url": "https://en.wikipedia.org/wiki/Michael_Ward_(bishop)",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/b/be/Michael_Ward%2C_by_Hugh_Howard.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "score": 0.371,
+      "allTimeViews": 4163,
+      "incomingLinks": 230,
+      "languages": 1
+    },
+    "5": {
+      "title": "Ballouhey",
+      "description": "Index of articles associated with the same name",
+      "extract": "Ballouhey, Ballouey, or Balloué are variants of a French surname. The name exists mainly in France in Isère and in Paris, as well as in South Africa. The etymology of the name is disputed; it originates either from Occitan or from Franche-Comté or from Basel.",
+      "url": "https://en.wikipedia.org/wiki/Ballouhey",
+      "thumbnail": null,
+      "score": 0.212,
+      "allTimeViews": 2696,
+      "incomingLinks": 1,
+      "languages": 2
+    }
+  }
+}
