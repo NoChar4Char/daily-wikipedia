@@ -1,0 +1,60 @@
+{
+  "date": "2026-12-26",
+  "levels": {
+    "1": {
+      "title": "Gene Hackman",
+      "description": "American actor (1930–2025)",
+      "extract": "Eugene Allen Hackman was an American actor. Considered one of the greatest actors of his generation and a paragon of the New Hollywood movement, Hackman's mainstream acting career spanned over four decades. He received several accolades, including two Academy Awards, two British Academy Film Awards, one Screen Actors Guild Award, one Silver Bear and four Golden Globe Awards.",
+      "url": "https://en.wikipedia.org/wiki/Gene_Hackman",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Gene_Hackman_in_the_White_House%2C_1987.jpg/330px-Gene_Hackman_in_the_White_House%2C_1987.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "score": 0.817,
+      "allTimeViews": 28369753,
+      "incomingLinks": 1370,
+      "languages": 84
+    },
+    "2": {
+      "title": "Kachin Independence Army",
+      "description": "Armed group in Myanmar",
+      "extract": "The Kachin Independence Army is a non-state armed group and the military wing of the Kachin Independence Organization (KIO), a political group of ethnic Kachins in Northern Myanmar. The Kachins are a coalition of six tribes whose homeland encompasses territory in China's Yunnan, Northeast India and Kachin State in Myanmar.",
+      "url": "https://en.wikipedia.org/wiki/Kachin_Independence_Army",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Kachin_People_Flag.svg/330px-Kachin_People_Flag.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "score": 0.59,
+      "allTimeViews": 649724,
+      "incomingLinks": 251,
+      "languages": 16
+    },
+    "3": {
+      "title": "Bihar State Power Holding Company Limited",
+      "description": "Electricity board in India",
+      "extract": "Bihar State Power Holding Company Limited (BSPHCL), formerly Bihar State Electricity Board (BSEB) is a state-owned electricity regulation board operating within the state of Bihar in India. BSEB was established in 1958 as a statutory corporation under the Electricity (Supply) Act, 1948. As of November 2012, BSEB has nearly 1,700 officers and 14,850 employees. The derated capacity comes to just 530 MW. The BSEB was unbundled on 2 August 2011. Power Finance Corporation was the main consultant for BSEB's restructuring.",
+      "url": "https://en.wikipedia.org/wiki/Bihar_State_Power_Holding_Company_Limited",
+      "thumbnail": null,
+      "score": 0.448,
+      "allTimeViews": 358519,
+      "incomingLinks": 161,
+      "languages": 2
+    },
+    "4": {
+      "title": "Travis Burns (rugby league)",
+      "description": "Australian rugby league footballer",
+      "extract": "Travis Burns is an Australian former professional rugby league footballer. He formerly played for St Helens in the Super League and the Penrith Panthers in the NRL. He now plays and coaches for the Wattles Rugby league club in Clifton Queensland",
+      "url": "https://en.wikipedia.org/wiki/Travis_Burns_(rugby_league)",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Travis_Burns.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "score": 0.383,
+      "allTimeViews": 38247,
+      "incomingLinks": 39,
+      "languages": 3
+    },
+    "5": {
+      "title": "George Edmond Crombie",
+      "description": "British diplomat (1908–1972)",
+      "extract": "George Edmond Crombie was a British diplomat.",
+      "url": "https://en.wikipedia.org/wiki/George_Edmond_Crombie",
+      "thumbnail": null,
+      "score": 0.202,
+      "allTimeViews": 205,
+      "incomingLinks": 3,
+      "languages": 2
+    }
+  }
+}
