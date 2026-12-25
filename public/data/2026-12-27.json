@@ -1,0 +1,60 @@
+{
+  "date": "2026-12-27",
+  "levels": {
+    "1": {
+      "title": "Harrison Ford",
+      "description": "American actor (born 1942)",
+      "extract": "Harrison Ford is an American actor. Regarded as a cinematic cultural icon, Ford became one of Hollywood's most bankable stars from the late 1970s into the early 2000s. His accolades include nominations for an Academy Award, a British Academy Film Award, two Emmy Awards, six Golden Globes and two SAG-AFTRA's Actor Awards. He is also the recipient of the AFI Life Achievement Award, Cecil B. DeMille Award, Honorary César, Honorary Palme d'Or and SAG-AFTRA Life Achievement Award.",
+      "url": "https://en.wikipedia.org/wiki/Harrison_Ford",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Harrison_Ford_-_Televerse_2025-03.jpg/330px-Harrison_Ford_-_Televerse_2025-03.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "score": 0.859,
+      "allTimeViews": 53423617,
+      "incomingLinks": 2321,
+      "languages": 103
+    },
+    "2": {
+      "title": "Marisol (Mexican TV series)",
+      "description": "1996 Mexican TV series or program",
+      "extract": "Marisol is a Mexican telenovela produced by Juan Osorio for Televisa in 1996. Telenovela is a remake of the 1977 Mexican telenovela Marcha nupcial. Famous and beloved Enrique Álvarez Félix died after he finished his work in Marisol.",
+      "url": "https://en.wikipedia.org/wiki/Marisol_(Mexican_TV_series)",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/en/f/ff/Marisol_Mexican_series_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "score": 0.555,
+      "allTimeViews": 116572,
+      "incomingLinks": 168,
+      "languages": 17
+    },
+    "3": {
+      "title": "Březno (Chomutov District)",
+      "description": "Municipality in Ústí nad Labem, Czech Republic",
+      "extract": "Březno is a municipality and village in Chomutov District in the Ústí nad Labem Region of the Czech Republic. It has about 1,400 inhabitants.",
+      "url": "https://en.wikipedia.org/wiki/B%C5%99ezno_(Chomutov_District)",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/B%C5%99ezno_-_souso%C5%A1%C3%AD_Panny_Marie%2C_svat%C3%A9ho_Jana_Nepomuck%C3%A9ho_a_svat%C3%A9ho_Josefa.jpg/330px-B%C5%99ezno_-_souso%C5%A1%C3%AD_Panny_Marie%2C_svat%C3%A9ho_Jana_Nepomuck%C3%A9ho_a_svat%C3%A9ho_Josefa.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "score": 0.493,
+      "allTimeViews": 3711,
+      "incomingLinks": 60,
+      "languages": 25
+    },
+    "4": {
+      "title": "Gerald L. Storch",
+      "description": "American businessman",
+      "extract": "Gerald L. Storch is a business executive who has led several large retailers. He is the Founder and CEO of Storch Advisors, a global business and management advisory firm. He is frequently on television as discussing retail and consumer news, including appearing on CNBC, Bloomberg, and Fox Business. Prior to Storch Advisors, he was CEO of HBC, the parent of Saks Fifth Avenue and Hudson's Bay Company. Prior to HBC, Storch was Chairman and CEO of Toys \"R\" Us, Inc. He also served as Vice Chairman of Target Corporation. He began his career at McKinsey & Company, where he was a partner with specialties in consumer goods and financial services. Storch, a graduate of Harvard College, Harvard Law School, and Harvard Business School, is a member of the Board of Directors of Bristol Myers Squibb and Fanatics, the leading retailer of officially licensed sports merchandise.",
+      "url": "https://en.wikipedia.org/wiki/Gerald_L._Storch",
+      "thumbnail": null,
+      "score": 0.314,
+      "allTimeViews": 71881,
+      "incomingLinks": 17,
+      "languages": 1
+    },
+    "5": {
+      "title": "Vazakas",
+      "description": "Surname list",
+      "extract": "Vazakas is a surname. Notable people with the surname include:Byron Vazakas (1905–1987), American poet\nGeorgios Vazakas, Greek footballer",
+      "url": "https://en.wikipedia.org/wiki/Vazakas",
+      "thumbnail": null,
+      "score": 0.118,
+      "allTimeViews": 154,
+      "incomingLinks": 0,
+      "languages": 1
+    }
+  }
+}
