@@ -1,0 +1,60 @@
+{
+  "date": "2026-12-28",
+  "levels": {
+    "1": {
+      "title": "John Lennon",
+      "description": "English musician and activist (1940–1980)",
+      "extract": "John Winston Ono Lennon was an English musician, songwriter and activist. He gained global fame as the founder of the Beatles, in which he was the co-lead vocalist and played rhythm guitar, later adopting lead and bass guitar, keyboards and other instruments. Lennon's songwriting partnership with Paul McCartney remains the most successful in history.",
+      "url": "https://en.wikipedia.org/wiki/John_Lennon",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/John_Lennon_%22Walls_and_Bridges%22_1974_press_photo_2_%28color%29_%28cropped%29.jpg/330px-John_Lennon_%22Walls_and_Bridges%22_1974_press_photo_2_%28color%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "score": 0.936,
+      "allTimeViews": 50673592,
+      "incomingLinks": 9853,
+      "languages": 145
+    },
+    "2": {
+      "title": "Silverton, Ohio",
+      "description": "Village in Ohio, United States",
+      "extract": "Silverton is a village in Hamilton County, Ohio, United States. The village was formed out of Columbia and Sycamore townships, but withdrew from both and formed a paper township. The population was 4,908 at the 2020 census.",
+      "url": "https://en.wikipedia.org/wiki/Silverton%2C_Ohio",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Silverton_Avenue_from_Home_Street.jpg/330px-Silverton_Avenue_from_Home_Street.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "score": 0.571,
+      "allTimeViews": 41487,
+      "incomingLinks": 135,
+      "languages": 31
+    },
+    "3": {
+      "title": "1949 in television",
+      "description": "",
+      "extract": "The year 1949 in television involved some significant events.\nBelow is a list of television-related events during 1949.",
+      "url": "https://en.wikipedia.org/wiki/1949_in_television",
+      "thumbnail": null,
+      "score": 0.517,
+      "allTimeViews": 67479,
+      "incomingLinks": 183,
+      "languages": 10
+    },
+    "4": {
+      "title": "Barnsley Warren",
+      "description": "Biological Site of Special Scientific Interest in Gloucestershire, England",
+      "extract": "Barnsley Warren is a 61.3-hectare (151-acre) biological Site of Special Scientific Interest in Gloucestershire, notified in 1954 and renotified in 1984. The site is also included in A Nature Conservation Review. It lies in a steep-sided dry valley, east of the A429, northeast of Cirencester in the Cotswolds. The site is listed in the 'Cotswold District' Local Plan 2001-2011 as a Key Wildlife Site (KWS).",
+      "url": "https://en.wikipedia.org/wiki/Barnsley_Warren",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Pulsatilla_vulgaris_%27Pasque_flower%27_%28Ranunculaceae%29_flower.jpg/330px-Pulsatilla_vulgaris_%27Pasque_flower%27_%28Ranunculaceae%29_flower.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "score": 0.347,
+      "allTimeViews": 6845,
+      "incomingLinks": 102,
+      "languages": 1
+    },
+    "5": {
+      "title": "Eusthenes",
+      "description": "Genus of true bugs",
+      "extract": "Eusthenes is a genus of Asian shield bugs in the family Tessaratomidae and tribe Tessaratomini, erected by Count François de Laporte in 1833. Species have been recorded from South and East Asia through to Indochina.",
+      "url": "https://en.wikipedia.org/wiki/Eusthenes",
+      "thumbnail": null,
+      "score": 0.225,
+      "allTimeViews": 564,
+      "incomingLinks": 2,
+      "languages": 3
+    }
+  }
+}
