@@ -1,0 +1,60 @@
+{
+  "date": "2026-12-29",
+  "levels": {
+    "1": {
+      "title": "Jamie Lee Curtis",
+      "description": "American actress and author (born 1958)",
+      "extract": "Jamie Lee Curtis is an American actress, producer, and children's author. Known for her performances in the horror and slasher genres, alongside multiple comedies, she is regarded as a \"scream queen\". As of 2023, her films have grossed over $2.5 billion at the box office. Curtis has received numerous accolades, including an Academy Award, a BAFTA Award, a Primetime Emmy Award, two Golden Globes, and two Actor Awards, as well as a nomination for a Grammy Award.",
+      "url": "https://en.wikipedia.org/wiki/Jamie_Lee_Curtis",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/2025_Jamie_Lee_Curtis_%28cropped%29.jpg/330px-2025_Jamie_Lee_Curtis_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "score": 0.811,
+      "allTimeViews": 38744569,
+      "incomingLinks": 1352,
+      "languages": 72
+    },
+    "2": {
+      "title": "Olivier Kapo",
+      "description": "French footballer (born 1980)",
+      "extract": "Obou Narcisse Olivier Kapo, known as Olivier Kapo, is a French former professional footballer who played as an attacking midfielder or left winger.",
+      "url": "https://en.wikipedia.org/wiki/Olivier_Kapo",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Olivier_Kapo_2005.jpg/330px-Olivier_Kapo_2005.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "score": 0.587,
+      "allTimeViews": 152628,
+      "incomingLinks": 150,
+      "languages": 28
+    },
+    "3": {
+      "title": "Rafael Filiberto Bonnelly",
+      "description": "President of the Dominican Republic from 1962 to 1963",
+      "extract": "Rafael Filiberto Bonnelly Fondeur was a Dominican politician, lawyer, scholar, diplomat who served as the 42nd president of the Dominican Republic from 1962 until 1963. Previously, he was the 25th vice president under President Joaquín Balaguer from 1960 to 1962.",
+      "url": "https://en.wikipedia.org/wiki/Rafael_Filiberto_Bonnelly",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Rafael_F.Bonnelly.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "score": 0.499,
+      "allTimeViews": 56393,
+      "incomingLinks": 78,
+      "languages": 13
+    },
+    "4": {
+      "title": "Sidney, West Virginia",
+      "description": "Unincorporated community in West Virginia, United States",
+      "extract": "Sidney is an unincorporated community located in Wayne County, West Virginia, south of Echo, WV and north of Genoa, WV.",
+      "url": "https://en.wikipedia.org/wiki/Sidney%2C_West_Virginia",
+      "thumbnail": null,
+      "score": 0.342,
+      "allTimeViews": 2453,
+      "incomingLinks": 62,
+      "languages": 2
+    },
+    "5": {
+      "title": "Colin Hyde Maidment",
+      "description": "Irish badminton player and official",
+      "extract": "Colin Hyde Maidment (1908–1955) was an Irish badminton player, national men's doubles and mixed champion in the 1930s, sporting administrator, and honorary secretary of the Badminton Union of Ireland.",
+      "url": "https://en.wikipedia.org/wiki/Colin_Hyde_Maidment",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Colin_Hyde_%28C.H.%29_Maidment.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "score": 0.214,
+      "allTimeViews": 752,
+      "incomingLinks": 6,
+      "languages": 1
+    }
+  }
+}
