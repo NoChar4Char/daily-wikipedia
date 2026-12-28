@@ -1,0 +1,60 @@
+{
+  "date": "2026-12-30",
+  "levels": {
+    "1": {
+      "title": "Tom Waits",
+      "description": "American musician and actor (born 1949)",
+      "extract": "Thomas Alan Waits is an American singer, songwriter, composer, and actor. His lyrics often focus on society's underbelly and are delivered in his trademark deep, gravelly voice. He began in the folk scene during the 1970s, but his music since the 1980s has reflected the influence of such diverse genres as rock, jazz, Delta blues, opera, vaudeville, cabaret, funk and experimental techniques verging on industrial music. Jim Fusilli calls him \"A keen, sensitive and sympathetic chronicler of the adrift and downtrodden\" who \"creates three-dimensional characters who, even in their confusion and despair, are capable of insight and startling points of view.\" His unique voice was described by Daniel Durchholz as sounding \"like it was soaked in a vat of bourbon, left hanging in the smokehouse for a few months, and then taken outside and run over with a car.\"",
+      "url": "https://en.wikipedia.org/wiki/Tom_Waits",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/TomWaits-byPhilipRomano2.jpg/330px-TomWaits-byPhilipRomano2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "score": 0.804,
+      "allTimeViews": 13300129,
+      "incomingLinks": 2309,
+      "languages": 60
+    },
+    "2": {
+      "title": "Loa, Utah",
+      "description": "Town in the state of Utah, United States",
+      "extract": "Loa is a town in and the county seat of Wayne County, Utah, United States, along State Route 24. The population was 516 at the 2020 census.",
+      "url": "https://en.wikipedia.org/wiki/Loa%2C_Utah",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/2010-1101-LoaUT.jpg/330px-2010-1101-LoaUT.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "score": 0.579,
+      "allTimeViews": 77361,
+      "incomingLinks": 100,
+      "languages": 36
+    },
+    "3": {
+      "title": "Siasconset, Massachusetts",
+      "description": "Census designated place in Massachusetts, United States",
+      "extract": "Siasconset is a census-designated place (CDP) at the eastern end of Nantucket Island, Massachusetts, United States, with an elevation of 52 feet (16 m). As of the 2020 census, Siasconset had a population of 505. Although unincorporated, the village has a post office, with the ZIP code 02564.",
+      "url": "https://en.wikipedia.org/wiki/Siasconset%2C_Massachusetts",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Post_Office%2C_Siasconset_MA.jpg/330px-Post_Office%2C_Siasconset_MA.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "score": 0.511,
+      "allTimeViews": 93907,
+      "incomingLinks": 51,
+      "languages": 18
+    },
+    "4": {
+      "title": "Ownership of the Minnesota Vikings",
+      "description": "",
+      "extract": "\n\nThe Minnesota Vikings are a professional American football team based in Minneapolis. They compete in the National Football League (NFL) as a member club of the National Football Conference (NFC) North division. The Vikings have been owned by Zygi Wilf and members of the Wilf family since 2005. He purchased the team from Red McCombs, who had owned it since 1998. Between 1960 and 1998, the Vikings were owned by various syndicates. From 1984 to 1991, control of the team was fought over by two ownership groups - one led by Carl Pohlad and Irwin L. Jacobs and the other by general manager Mike Lynn.",
+      "url": "https://en.wikipedia.org/wiki/Ownership_of_the_Minnesota_Vikings",
+      "thumbnail": null,
+      "score": 0.385,
+      "allTimeViews": 58790,
+      "incomingLinks": 125,
+      "languages": 1
+    },
+    "5": {
+      "title": "Gigantic Brewing Company",
+      "description": "Brewery in Portland, Oregon, U.S.",
+      "extract": "Gigantic Brewing Company is a brewery based in Portland, Oregon, United States. Ben Love and Van Havig launched the business in 2012.",
+      "url": "https://en.wikipedia.org/wiki/Gigantic_Brewing_Company",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Portland%2C_Oregon%2C_US_-_June_2025_-_001.jpg/330px-Portland%2C_Oregon%2C_US_-_June_2025_-_001.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "score": 0.188,
+      "allTimeViews": 537,
+      "incomingLinks": 3,
+      "languages": 1
+    }
+  }
+}
