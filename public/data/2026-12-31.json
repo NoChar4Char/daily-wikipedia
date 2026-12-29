@@ -1,0 +1,60 @@
+{
+  "date": "2026-12-31",
+  "levels": {
+    "1": {
+      "title": "Charles III",
+      "description": "King of the United Kingdom since 2022",
+      "extract": "Charles III is King of the United Kingdom and 14 other Commonwealth realms.",
+      "url": "https://en.wikipedia.org/wiki/Charles_III",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/King_Charles_III_%28July_2023%29.jpg/330px-King_Charles_III_%28July_2023%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "score": 0.946,
+      "allTimeViews": 47485637,
+      "incomingLinks": 10550,
+      "languages": 163
+    },
+    "2": {
+      "title": "Michael Jackson: The Experience",
+      "description": "2010 video game",
+      "extract": "Michael Jackson: The Experience is a music video game based on Michael Jackson's songs. It was developed and published by Ubisoft, and was released for the Nintendo DS, PlayStation Portable, and Wii in November 2010, for the PlayStation 3's PlayStation Move and the Xbox 360's Kinect in April 2011, for the Nintendo 3DS in November 2011, for iOS devices exclusively in North America on 7 December 2011, and for PlayStation Vita in February 2012. The Japanese release on 8 December 2011 only revised the PlayStation 3, Xbox 360, and Wii consoles.",
+      "url": "https://en.wikipedia.org/wiki/Michael_Jackson%3A_The_Experience",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/en/3/30/Michael_Jackson_The_Experience_Game_Cover.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "score": 0.617,
+      "allTimeViews": 576714,
+      "incomingLinks": 338,
+      "languages": 21
+    },
+    "3": {
+      "title": "List of ministers for foreign affairs of Malta",
+      "description": "",
+      "extract": "This is a list of ministers for foreign affairs of Malta. The ministry was established in 1964, and is now housed at Palazzo Parisio and other buildings in Valletta.",
+      "url": "https://en.wikipedia.org/wiki/List_of_ministers_for_foreign_affairs_of_Malta",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Coat_of_arms_of_Malta.svg/330px-Coat_of_arms_of_Malta.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "score": 0.455,
+      "allTimeViews": 3941,
+      "incomingLinks": 228,
+      "languages": 6
+    },
+    "4": {
+      "title": "Inga Bite",
+      "description": "Latvian politician",
+      "extract": "Inga Bite is a Latvian politician. She is the member of the Zatlers' Reform Party and a deputy of the 11th Saeima. She began her current term in parliament on 17 October 2011. She has graduated from University of Latvia.",
+      "url": "https://en.wikipedia.org/wiki/Inga_Bite",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/11.Saeimas_deput%C4%81te_Inga_Bite.jpg/330px-11.Saeimas_deput%C4%81te_Inga_Bite.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "score": 0.283,
+      "allTimeViews": 2926,
+      "incomingLinks": 4,
+      "languages": 4
+    },
+    "5": {
+      "title": "Jamie Mott",
+      "description": "Australian jockey",
+      "extract": "\n\nJamie Mott is an Australian jockey based in Victoria.",
+      "url": "https://en.wikipedia.org/wiki/Jamie_Mott",
+      "thumbnail": null,
+      "score": 0.223,
+      "allTimeViews": 3484,
+      "incomingLinks": 4,
+      "languages": 1
+    }
+  }
+}
