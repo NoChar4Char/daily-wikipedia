@@ -1,0 +1,60 @@
+{
+  "date": "2027-01-01",
+  "levels": {
+    "1": {
+      "title": "Hayden Panettiere",
+      "description": "American actress and singer (1989–2026)",
+      "extract": "Hayden Lesley Panettiere was an American actress and singer. She first appeared on screen when she was 11 months old, in a 1990 commercial; by age five, she had appeared in more than 50 commercials. Her first major television roles were as Sarah Roberts in the soap opera One Life to Live (1994–1997) and Lizzie Spaulding in the soap opera Guiding Light (1996–2000). She then earned a Grammy nomination for the spoken-word album for A Bug's Life Read-Along (1998), making her the sixth-youngest nominee for the award.",
+      "url": "https://en.wikipedia.org/wiki/Hayden_Panettiere",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Hayden_Panettiere_2009_%28Straighten_Crop%29.jpg/330px-Hayden_Panettiere_2009_%28Straighten_Crop%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "score": 0.79,
+      "allTimeViews": 43405625,
+      "incomingLinks": 853,
+      "languages": 67
+    },
+    "2": {
+      "title": "Sara Seager",
+      "description": "Canadian astronomer",
+      "extract": "Sara Seager is a Canadian-American astronomer and planetary scientist. As of October 1, 2026 she is the North Star Distinguished Professor at her alma mater the University of Toronto, in the Canadian Institute for Theoretical Astrophysics (CITA), having previously spent 20 years as a professor at the Massachusetts Institute of Technology. Seager is known for her work on extrasolar planets and their atmospheres. She is the author of two textbooks on these topics, and has been recognized for her research by Popular Science, Discover Magazine, Nature, and TIME Magazine. Seager was awarded a MacArthur Fellowship in 2013 citing her theoretical work on detecting chemical signatures on exoplanet atmospheres and developing low-cost space observatories to observe planetary transits.",
+      "url": "https://en.wikipedia.org/wiki/Sara_Seager",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Sara_Seager_CHF-Cain-Conference-May-2016-059.jpg/330px-Sara_Seager_CHF-Cain-Conference-May-2016-059.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "score": 0.574,
+      "allTimeViews": 276688,
+      "incomingLinks": 72,
+      "languages": 31
+    },
+    "3": {
+      "title": "439 Ohio",
+      "description": "Main-belt asteroid",
+      "extract": "439 Ohio is a large main belt asteroid.",
+      "url": "https://en.wikipedia.org/wiki/439_Ohio",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/439_Ohio.png/330px-439_Ohio.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "score": 0.488,
+      "allTimeViews": 5331,
+      "incomingLinks": 21,
+      "languages": 39
+    },
+    "4": {
+      "title": "Hal O'Hagan",
+      "description": "American baseball player (1869–1913)",
+      "extract": "Patrick Henry O'Hagan was an American Major League Baseball first baseman who played for two seasons. He played for the Washington Senators in 1892 and for the three following teams in 1902: the Chicago Cubs, the Cleveland Bronchos, and the New York Giants.",
+      "url": "https://en.wikipedia.org/wiki/Hal_O'Hagan",
+      "thumbnail": null,
+      "score": 0.303,
+      "allTimeViews": 2612,
+      "incomingLinks": 21,
+      "languages": 2
+    },
+    "5": {
+      "title": "Bua Ngam, Buntharik",
+      "description": "Subdistrict in Thailand",
+      "extract": "Bua Ngam is a tambon (subdistrict) located in the central region of Buntharik district, in Ubon Ratchathani Province, Thailand. In 2021, it had a population of 10,374 people. Neighbouring subdistricts are Huai Kha, Non Kho, Nong Sano, and Phon Ngam.",
+      "url": "https://en.wikipedia.org/wiki/Bua_Ngam%2C_Buntharik",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/%E0%B8%95%E0%B8%B3%E0%B8%9A%E0%B8%A5%E0%B8%9A%E0%B8%B1%E0%B8%A7%E0%B8%87%E0%B8%B2%E0%B8%A1_%E0%B8%AD%E0%B8%B3%E0%B9%80%E0%B8%A0%E0%B8%AD%E0%B8%9A%E0%B8%B8%E0%B8%93%E0%B8%91%E0%B8%A3%E0%B8%B4%E0%B8%81.png/330px-%E0%B8%95%E0%B8%B3%E0%B8%9A%E0%B8%A5%E0%B8%9A%E0%B8%B1%E0%B8%A7%E0%B8%87%E0%B8%B2%E0%B8%A1_%E0%B8%AD%E0%B8%B3%E0%B9%80%E0%B8%A0%E0%B8%AD%E0%B8%9A%E0%B8%B8%E0%B8%93%E0%B8%91%E0%B8%A3%E0%B8%B4%E0%B8%81.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "score": 0.215,
+      "allTimeViews": 796,
+      "incomingLinks": 6,
+      "languages": 1
+    }
+  }
+}
