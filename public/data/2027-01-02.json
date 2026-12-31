@@ -1,0 +1,60 @@
+{
+  "date": "2027-01-02",
+  "levels": {
+    "1": {
+      "title": "Ronda Rousey",
+      "description": "American mixed martial artist (born 1987)",
+      "extract": "Ronda Jean Rousey is an American actress, retired professional wrestler, former judoka, and former mixed martial artist. She is best known for her tenures in the Ultimate Fighting Championship (UFC) and WWE.",
+      "url": "https://en.wikipedia.org/wiki/Ronda_Rousey",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Rousey_HOF_2018_%28cropped%29.jpg/330px-Rousey_HOF_2018_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "score": 0.79,
+      "allTimeViews": 36825484,
+      "incomingLinks": 1387,
+      "languages": 53
+    },
+    "2": {
+      "title": "CNN Heroes",
+      "description": "Television special created by CNN",
+      "extract": "CNN Heroes: An All-Star Tribute is a television special created by CNN to honor individuals who make extraordinary contributions to humanitarian aid and make a difference in their communities. The program was started in 2007. Since 2016, the program was hosted by Anderson Cooper and Kelly Ripa. Honorees are introduced during the fall of each year and the audience is encouraged to vote online for the CNN Hero of the Year. Ten recipients are honored and each receive US$10,000. The top recipient is chosen as the CNN Hero of the Year and receives an additional US$100,000 to continue their work. During the broadcast celebrating their achievements, the honorees are introduced by celebrities who actively support their charity work. To celebrate the 10th anniversary, the 2016 edition had an additional segment where five previous Hero of the Year winners were chosen as candidates for the Superhero of the Year award, which was decided with an online poll.",
+      "url": "https://en.wikipedia.org/wiki/CNN_Heroes",
+      "thumbnail": null,
+      "score": 0.55,
+      "allTimeViews": 252048,
+      "incomingLinks": 386,
+      "languages": 8
+    },
+    "3": {
+      "title": "Faye Wong discography",
+      "description": "",
+      "extract": "The discography of Chinese singer Faye Wong includes 20 studio albums and 5 extended plays (EP). Wong began recording when she was a high-school student in China, releasing six albums during these years, including many cover versions of hits by Teresa Teng. In 1989, she began her official recording career in Hong Kong with Cinepoly Records. They gave her the stage name Wong Jing Man along with an English pseudonym, Shirley Wong, which was the title of her debut album.",
+      "url": "https://en.wikipedia.org/wiki/Faye_Wong_discography",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Faye_2011_Hong_Kong_%281%29_%28cropped%29.jpg/330px-Faye_2011_Hong_Kong_%281%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "score": 0.423,
+      "allTimeViews": 118734,
+      "incomingLinks": 50,
+      "languages": 4
+    },
+    "4": {
+      "title": "List of people known as the Magnificent",
+      "description": "",
+      "extract": "\nThe Magnificent is an epithet applied to:",
+      "url": "https://en.wikipedia.org/wiki/List_of_people_known_as_the_Magnificent",
+      "thumbnail": null,
+      "score": 0.252,
+      "allTimeViews": 16801,
+      "incomingLinks": 5,
+      "languages": 1
+    },
+    "5": {
+      "title": "Charles James (British Army officer)",
+      "description": "English army officer and writer",
+      "extract": "Major Charles James (1757/8–1821) was an English army officer and miscellaneous writer.",
+      "url": "https://en.wikipedia.org/wiki/Charles_James_(British_Army_officer)",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Charles_James_%28frontispiece_to_the_1808_edition_of_his_poems%29.jpg/330px-Charles_James_%28frontispiece_to_the_1808_edition_of_his_poems%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "score": 0.218,
+      "allTimeViews": 959,
+      "incomingLinks": 6,
+      "languages": 1
+    }
+  }
+}
