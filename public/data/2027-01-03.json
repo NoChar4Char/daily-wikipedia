@@ -1,0 +1,60 @@
+{
+  "date": "2027-01-03",
+  "levels": {
+    "1": {
+      "title": "List of countries by GDP (nominal)",
+      "description": "",
+      "extract": "Gross domestic product (GDP) is the market value of all final goods and services from a nation in a given year. Countries are sorted by nominal GDP estimates from financial and statistical institutions, which are calculated at market or government official exchange rates. Nominal GDP does not take into account differences in the cost of living in different countries, and the results can vary greatly from one year to another based on fluctuations in the exchange rates of the country's currency. Such fluctuations may change a country's ranking from one year to the next, even though they often make little or no difference in the standard of living of its population.",
+      "url": "https://en.wikipedia.org/wiki/List_of_countries_by_GDP_(nominal)",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Countries_by_GDP_%28nominal%29.svg/330px-Countries_by_GDP_%28nominal%29.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "score": 0.838,
+      "allTimeViews": 61323024,
+      "incomingLinks": 2051,
+      "languages": 81
+    },
+    "2": {
+      "title": "Ibn al-Shatir",
+      "description": "Arab astronomer and clockmaker (1304–1375)",
+      "extract": "ʿAbu al-Ḥasan Alāʾ al‐Dīn bin Alī bin Ibrāhīm bin Muhammad bin al-Matam al-Ansari, known as Ibn al-Shatir or Ibn ash-Shatir was an Arab astronomer, mathematician and engineer. He worked as muwaqqit in the Umayyad Mosque in Damascus and constructed a sundial for its minaret in 1371/72.",
+      "url": "https://en.wikipedia.org/wiki/Ibn_al-Shatir",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Ibn-al-shatir2.gif/330px-Ibn-al-shatir2.gif?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "score": 0.599,
+      "allTimeViews": 133214,
+      "incomingLinks": 246,
+      "languages": 26
+    },
+    "3": {
+      "title": "Rail transport in Liberia",
+      "description": "",
+      "extract": "Railways in Liberia comprised two lines into the interior of the country from the port of Monrovia in the northwest, and one line from the port of Buchanan in the centre. The lines were built between 1951 and 1964 principally to transport iron ore. All three lines closed down, two due to the effects of the two Liberian Civil Wars. The Bong Mine Railway recommenced operations in 2003. The Lamco Railway was rebuilt by ArcelorMittal and put back into service in 2011 as far as Tokadeh, Nimba County, allowing export of iron ore from the company's mine on the Guinean border via the Port of Buchanan.",
+      "url": "https://en.wikipedia.org/wiki/Rail_transport_in_Liberia",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Liberia_Railways.png/330px-Liberia_Railways.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "score": 0.45,
+      "allTimeViews": 14028,
+      "incomingLinks": 127,
+      "languages": 6
+    },
+    "4": {
+      "title": "Tonight We'll Dance at Home",
+      "description": "1972 Romanian film",
+      "extract": "Tonight We'll Dance at Home is a 1972 Romanian comedy film directed by Geo Saizescu.",
+      "url": "https://en.wikipedia.org/wiki/Tonight_We'll_Dance_at_Home",
+      "thumbnail": null,
+      "score": 0.329,
+      "allTimeViews": 7249,
+      "incomingLinks": 11,
+      "languages": 4
+    },
+    "5": {
+      "title": "Faruk Aytek",
+      "description": "Turkish engineer and politician",
+      "extract": "Faruk Aytek is a Turkish engineer and politician who has served as a Member of Parliament (MP) in the Grand National Assembly of Turkey since 2018.",
+      "url": "https://en.wikipedia.org/wiki/Faruk_Aytek",
+      "thumbnail": null,
+      "score": 0.233,
+      "allTimeViews": 341,
+      "incomingLinks": 2,
+      "languages": 4
+    }
+  }
+}
